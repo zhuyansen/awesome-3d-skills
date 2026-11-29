@@ -8,7 +8,6 @@ authors and stay under the license of the project they come from. To have one re
 |---|---|---|---|
 | `3DSceneAgent__Vibe3DScene.jpg` | [3DSceneAgent/Vibe3DScene](https://github.com/3DSceneAgent/Vibe3DScene) | Apache-2.0 | [source](https://raw.githubusercontent.com/3DSceneAgent/Vibe3DScene/HEAD/assets/teaser.png) |
 | `achimala__dream-loop.gif` | [achimala/dream-loop](https://github.com/achimala/dream-loop) | MIT | [source](https://raw.githubusercontent.com/achimala/dream-loop/HEAD/assets/vesper-preview.gif) |
-| `ahujasid__mcp-for-blender.jpg` | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | MIT | [source](https://raw.githubusercontent.com/ahujasid/mcp-for-blender/HEAD/assets/addon-instructions.png) |
 | `apekshik__anyscene.jpg` | [apekshik/anyscene](https://github.com/apekshik/anyscene) | MIT | [source](https://raw.githubusercontent.com/apekshik/anyscene/HEAD/docs/media/strip.jpg) |
 | `arjun988__blender-skills.jpg` | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | MIT | [source](https://raw.githubusercontent.com/arjun988/blender-skills/HEAD/assets/Blender.png) |
 | `armpro24-blip__cad-cae-copilot.jpg` | [armpro24-blip/cad-cae-copilot](https://github.com/armpro24-blip/cad-cae-copilot) | MIT | [source](https://raw.githubusercontent.com/armpro24-blip/cad-cae-copilot/HEAD/docs/assets/images/example1.webp) |

@@ -369,16 +369,6 @@
   "file": "achimala__dream-loop.gif",
   "still": "achimala__dream-loop.jpg"
  },
- "ahujasid/mcp-for-blender": {
-  "repo": "ahujasid/mcp-for-blender",
-  "url": "https://raw.githubusercontent.com/ahujasid/mcp-for-blender/HEAD/assets/addon-instructions.png",
-  "alt": "MCP for Blender in the sidebar",
-  "score": -0.6,
-  "type": "image/png",
-  "bytes": 401073,
-  "file": "ahujasid__mcp-for-blender.jpg",
-  "still": "ahujasid__mcp-for-blender.jpg"
- },
  "apekshik/anyscene": {
   "repo": "apekshik/anyscene",
   "url": "https://raw.githubusercontent.com/apekshik/anyscene/HEAD/docs/media/strip.jpg",
