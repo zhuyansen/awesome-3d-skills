@@ -299,6 +299,16 @@
   "file": "PatrykIti__blender-ai-mcp.jpg",
   "still": "PatrykIti__blender-ai-mcp.jpg"
  },
+ "Rain-dust/paper-vinyl": {
+  "repo": "Rain-dust/paper-vinyl",
+  "url": "https://raw.githubusercontent.com/Rain-dust/paper-vinyl/HEAD/docs/sidewalk-groove.jpg",
+  "alt": "《街角开舞》中的纸电车与折纸鲸。两幅画面均由仓库模板渲染。",
+  "score": 0.0,
+  "type": "image/jpeg",
+  "bytes": 114467,
+  "file": "Rain-dust__paper-vinyl.jpg",
+  "still": "Rain-dust__paper-vinyl.jpg"
+ },
  "SamedVossberg/3d-brain-animations": {
   "repo": "SamedVossberg/3d-brain-animations",
   "url": "https://raw.githubusercontent.com/SamedVossberg/3d-brain-animations/HEAD/assets/demo.gif",
@@ -868,6 +878,16 @@
   "bytes": 6961766,
   "file": "yoruuuchan__create-blender-story-video.gif",
   "still": "yoruuuchan__create-blender-story-video.jpg"
+ },
+ "zhicwan/manifold3d-mcp": {
+  "repo": "zhicwan/manifold3d-mcp",
+  "url": "https://raw.githubusercontent.com/zhicwan/manifold3d-mcp/HEAD/docs/assets/phone-stand-canvas.png",
+  "alt": "Copilot Canvas showing a parametric phone stand with a tilted backrest and widen",
+  "score": -0.15,
+  "type": "image/png",
+  "bytes": 383020,
+  "file": "zhicwan__manifold3d-mcp.jpg",
+  "still": "zhicwan__manifold3d-mcp.jpg"
  },
  "zorrobyte/asset-studio": {
   "repo": "zorrobyte/asset-studio",
