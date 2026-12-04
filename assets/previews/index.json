@@ -119,6 +119,16 @@
   "file": "EL4CTEO__blender-skills.jpg",
   "still": "EL4CTEO__blender-skills.jpg"
  },
+ "EL4CTEO/rust-blender-mcp": {
+  "repo": "EL4CTEO/rust-blender-mcp",
+  "url": "https://raw.githubusercontent.com/EL4CTEO/rust-blender-mcp/main/docs/speed.gif",
+  "alt": "Startup 15 ms against 1.0 s, a line of Python 2.6 ms against 53 ms, reading the ",
+  "score": 2.2,
+  "type": "image/gif",
+  "bytes": 138542,
+  "file": "EL4CTEO__rust-blender-mcp.gif",
+  "still": "EL4CTEO__rust-blender-mcp.jpg"
+ },
  "EYamanS/chisel": {
   "repo": "EYamanS/chisel",
   "url": "https://raw.githubusercontent.com/EYamanS/chisel/HEAD/docs/example.png",
@@ -439,6 +449,16 @@
   "file": "codepawl__viz3d.jpg",
   "still": "codepawl__viz3d.jpg"
  },
+ "cth9191/blender-to-web": {
+  "repo": "cth9191/blender-to-web",
+  "url": "https://raw.githubusercontent.com/cth9191/blender-to-web/HEAD/docs/img/hero.gif",
+  "alt": "A jet engine turning: wireframe wiping into one colour per part",
+  "score": 2.5,
+  "type": "image/gif",
+  "bytes": 5195727,
+  "file": "cth9191__blender-to-web.gif",
+  "still": "cth9191__blender-to-web.jpg"
+ },
  "czlonkowski/blender-web-3d-skill": {
   "repo": "czlonkowski/blender-web-3d-skill",
   "url": "https://raw.githubusercontent.com/czlonkowski/blender-web-3d-skill/HEAD/docs/demo-cycles.jpg",
@@ -738,6 +758,16 @@
   "bytes": 1117575,
   "file": "rtmandreyev__construct.gif",
   "still": "rtmandreyev__construct.jpg"
+ },
+ "run58669-maker/lowpoly-photo-collage": {
+  "repo": "run58669-maker/lowpoly-photo-collage",
+  "url": "https://raw.githubusercontent.com/run58669-maker/lowpoly-photo-collage/HEAD/examples/newspaper.gif",
+  "alt": "newspaper",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 3680418,
+  "file": "run58669-maker__lowpoly-photo-collage.gif",
+  "still": "run58669-maker__lowpoly-photo-collage.jpg"
  },
  "runreal/unreal-mcp": {
   "repo": "runreal/unreal-mcp",
