@@ -509,6 +509,16 @@
   "file": "dennisonbertram__emulsion.jpg",
   "still": "dennisonbertram__emulsion.jpg"
  },
+ "droppedoutofcontext/claude-3d-character-skill": {
+  "repo": "droppedoutofcontext/claude-3d-character-skill",
+  "url": "https://raw.githubusercontent.com/droppedoutofcontext/claude-3d-character-skill/HEAD/docs/demo.gif",
+  "alt": "Hoodling: run, jump, gestures",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 6919806,
+  "file": "droppedoutofcontext__claude-3d-character-skill.gif",
+  "still": "droppedoutofcontext__claude-3d-character-skill.jpg"
+ },
  "duosheng/threejs-to-3d-model": {
   "repo": "duosheng/threejs-to-3d-model",
   "url": "https://raw.githubusercontent.com/duosheng/threejs-to-3d-model/HEAD/docs/images/brood-tyrant-walk.jpg",
@@ -689,6 +699,16 @@
   "file": "liyingsong99__AIBridge.jpg",
   "still": "liyingsong99__AIBridge.jpg"
  },
+ "manfye/blender-film-making": {
+  "repo": "manfye/blender-film-making",
+  "url": "https://raw.githubusercontent.com/manfye/blender-film-making/HEAD/docs/media/ember_ring_sun.gif",
+  "alt": "Ember and the Ring Sun",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 1658389,
+  "file": "manfye__blender-film-making.gif",
+  "still": "manfye__blender-film-making.jpg"
+ },
  "mintdotgg/mint-threejs-skills": {
   "repo": "mintdotgg/mint-threejs-skills",
   "url": "https://play.mint.gg/experience-assets/vanguard-protocol/social-card.webp",
@@ -718,6 +738,16 @@
   "bytes": 220326,
   "file": "nirholas__three.ws.jpg",
   "still": "nirholas__three.ws.jpg"
+ },
+ "okimesem1983/blender-ai-mcp-addon": {
+  "repo": "okimesem1983/blender-ai-mcp-addon",
+  "url": "https://raw.githubusercontent.com/okimesem1983/blender-ai-mcp-addon/HEAD/docs/images/studio.png",
+  "alt": "AI chat workspace with a live Blender scene preview",
+  "score": 1.8,
+  "type": "image/png",
+  "bytes": 136874,
+  "file": "okimesem1983__blender-ai-mcp-addon.jpg",
+  "still": "okimesem1983__blender-ai-mcp-addon.jpg"
  },
  "pascalorg/editor": {
   "repo": "pascalorg/editor",
