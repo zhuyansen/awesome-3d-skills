@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-让 AI agent **做 3D** 的开源 MCP 服务和 skill,给 Claude Code、Codex、Cursor 等 agent 用:Blender、Unity、Godot、Unreal,FreeCAD 等 CAD 工具,网页 3D 的 Three.js,以及 3D 模型生成。共 221 个仓库,每个都由 [Agent Skills Hub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
+让 AI agent **做 3D** 的开源 MCP 服务和 skill,给 Claude Code、Codex、Cursor 等 agent 用:Blender、Unity、Godot、Unreal,FreeCAD 等 CAD 工具,网页 3D 的 Three.js,以及 3D 模型生成。共 223 个仓库,每个都由 [Agent Skills Hub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
 
 带类型筛选的在线页面:**[https://agentskillshub.top/best/3d-mcp/](https://agentskillshub.top/best/3d-mcp/)** · 每 8 小时刷新
 
@@ -36,7 +36,7 @@
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><b>🏰 Unreal 引擎</b><br><sub>26 个仓库</sub><br><br><a href="https://github.com/runreal/unreal-mcp"><img src="assets/previews/runreal__unreal-mcp.gif" width="260" alt="runreal/unreal-mcp"></a><br><sub>给 Unreal 引擎用。</sub><br><a href="#type-unreal"><b>查看列表 →</b></a></td>
-<td align="center" valign="top" width="33%"><b>📐 CAD 与工程设计</b><br><sub>29 个仓库</sub><br><br><a href="https://github.com/wzyn20051216/solidworks-automation-skill"><img src="assets/previews/wzyn20051216__solidworks-automation-skill.gif" width="260" alt="wzyn20051216/solidworks-automation-skill"></a><br><sub>CAD 与工程设计:FreeCAD、OpenSCAD、CadQuery、Fusion 360、SolidWorks、KiCad、文字生成 CAD。</sub><br><a href="#type-cad"><b>查看列表 →</b></a></td>
+<td align="center" valign="top" width="33%"><b>📐 CAD 与工程设计</b><br><sub>31 个仓库</sub><br><br><a href="https://github.com/wzyn20051216/solidworks-automation-skill"><img src="assets/previews/wzyn20051216__solidworks-automation-skill.gif" width="260" alt="wzyn20051216/solidworks-automation-skill"></a><br><sub>CAD 与工程设计:FreeCAD、OpenSCAD、CadQuery、Fusion 360、SolidWorks、KiCad、文字生成 CAD。</sub><br><a href="#type-cad"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🎬 其他 3D 软件</b><br><sub>5 个仓库</sub><br><br><a href="https://github.com/dcc-mcp/dcc-mcp-core"><img src="assets/previews/dcc-mcp__dcc-mcp-core.jpg" width="260" alt="dcc-mcp/dcc-mcp-core"></a><br><sub>Maya、Houdini、Cinema 4D、3ds Max、SketchUp、Rhino 和 Spline。</sub><br><a href="#type-dcc"><b>查看列表 →</b></a></td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@
 - [🎮 Unity](#type-unity) (28)
 - [🤖 Godot](#type-godot) (24)
 - [🏰 Unreal 引擎](#type-unreal) (26)
-- [📐 CAD 与工程设计](#type-cad) (29)
+- [📐 CAD 与工程设计](#type-cad) (31)
 - [🎬 其他 3D 软件](#type-dcc) (5)
 - [🌐 Three.js 与网页 3D](#type-web3d) (42)
 - [✨ 3D 模型生成](#type-gen3d) (14)
@@ -117,57 +117,57 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 37.4k | 社区插件，可用任意 LLM 控制 Blender 3D。与官方 Blender 基金会无关。 | [SAFE](https://agentskillshub.top/skill/ahujasid/mcp-for-blender/) |
-| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 6.0k | 94 个 Blender 专业 skill，适用于 Cursor、Claude Code、Kiro 和 Codex，借助 MCP 实现从初步搭建到引擎导出的生… | [SAFE](https://agentskillshub.top/skill/arjun988/blender-skills/) |
-| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | 4.9k | Claude Code/Codex/Gemini CLI/Copilot/Cursor Blender 5.2：建模/UV/PBR/烘焙/绑定/动画/导出/QA | [SAFE](https://agentskillshub.top/skill/EL4CTEO/blender-skills/) |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 37.6k | 社区插件，可用任意 LLM 控制 Blender 3D。与官方 Blender 基金会无关。 | [SAFE](https://agentskillshub.top/skill/ahujasid/mcp-for-blender/) |
+| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 6.1k | 94 个 Blender 专业 skill，适用于 Cursor、Claude Code、Kiro 和 Codex，借助 MCP 实现从初步搭建到引擎导出的生… | [SAFE](https://agentskillshub.top/skill/arjun988/blender-skills/) |
+| [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | 5.0k | Claude Code/Codex/Gemini CLI/Copilot/Cursor Blender 5.2：建模/UV/PBR/烘焙/绑定/动画/导出/QA | [SAFE](https://agentskillshub.top/skill/EL4CTEO/blender-skills/) |
 | [sixtysevenlf/dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) | 2.4k | DSH x Blender 实时插件 v2.0：AI 经 TCP 直连 Blender，无 MCP，含16个工具、186项操作及侧栏面板。 | [SAFE](https://agentskillshub.top/skill/sixtysevenlf/dsh-blender-plugin/) |
 | [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) | 1.7k | Blender场景：视口中的AI图像、视频、3D和PBR材质，以及供agent使用的本地MCP服务器。Blender 5.0+扩展，GPL-3.0-or-la… | [SAFE](https://agentskillshub.top/skill/scenario-labs/blender-plugin/) |
+| [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | 1.5k | Blender AI助手与MCP服务器：视觉对话、场景工具、多agent工作流，兼容ChatGPT、Claude、Gemini、Ollama、OpenCode。 | [SAFE](https://agentskillshub.top/skill/okimesem1983/blender-ai-mcp-addon/) |
 | [huggingface/meshgen](https://github.com/huggingface/meshgen) | 951 | 在 Blender 中直接使用 AI Agents。 | [SAFE](https://agentskillshub.top/skill/huggingface/meshgen/) |
-| [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | 722 | Blender AI助手与MCP服务器：视觉对话、场景工具、多agent工作流，兼容ChatGPT、Claude、Gemini、Ollama、OpenCode。 | [SAFE](https://agentskillshub.top/skill/okimesem1983/blender-ai-mcp-addon/) |
-| [Mixar-AI/mixar-app](https://github.com/Mixar-AI/mixar-app) | 644 | 基于 Blender 的 AI 3D 工具套件，集成 agent、情绪板、生成工具和分层绘画 | [SAFE](https://agentskillshub.top/skill/Mixar-AI/mixar-app/) |
-| [apekshik/anyscene](https://github.com/apekshik/anyscene) | 532 | AI agents根据一段话生成照片级Blender场景：fal图像转3D道具，脚本化布局、灯光、镜头和调色 | [SAFE](https://agentskillshub.top/skill/apekshik/anyscene/) |
-| [squall01337/mixamo-llm-mocap](https://github.com/squall01337/mixamo-llm-mocap) | 481 | 将视频转为 Mixamo 绑定动画：GVHMR 估计、规范驱动重定向，MCP 在 Blender 中应用 FK。支持任意 Mixamo 角色，可由 AI ag… | [SAFE](https://agentskillshub.top/skill/squall01337/mixamo-llm-mocap/) |
-| [kevinbadi/blender-skills](https://github.com/kevinbadi/blender-skills) | 444 | Claude Code 的 Blender skill：3D 产品生成与摄像机动画工作流 | [SAFE](https://agentskillshub.top/skill/kevinbadi/blender-skills/) |
-| [codepawl/creator-generalist](https://github.com/codepawl/creator-generalist) | 409 | 让 AI agent 具备专业的 2D 和 3D 技能 | [SAFE](https://agentskillshub.top/skill/codepawl/creator-generalist/) |
-| [cth9191/blender-to-web](https://github.com/cth9191/blender-to-web) | 309 | 两个 agent skill：由 agent 团队根据数值文件构建精细 Blender 模型，再导入实时 Three.js 网页并保持原有外观。 | [SAFE](https://agentskillshub.top/skill/cth9191/blender-to-web/) |
-| [XliuXjianX/blender-production-skills](https://github.com/XliuXjianX/blender-production-skills) | 303 | Codex 的 Blender 生产级技能套件：建模、几何节点、模拟、材质、拓扑、场景验证与参考图重建。 | [SAFE](https://agentskillshub.top/skill/XliuXjianX/blender-production-skills/) |
+| [Mixar-AI/mixar-app](https://github.com/Mixar-AI/mixar-app) | 645 | 基于 Blender 的 AI 3D 工具套件，集成 agent、情绪板、生成工具和分层绘画 | [SAFE](https://agentskillshub.top/skill/Mixar-AI/mixar-app/) |
+| [apekshik/anyscene](https://github.com/apekshik/anyscene) | 534 | AI agents根据一段话生成照片级Blender场景：fal图像转3D道具，脚本化布局、灯光、镜头和调色 | [SAFE](https://agentskillshub.top/skill/apekshik/anyscene/) |
+| [squall01337/mixamo-llm-mocap](https://github.com/squall01337/mixamo-llm-mocap) | 482 | 将视频转为 Mixamo 绑定动画：GVHMR 估计、规范驱动重定向，MCP 在 Blender 中应用 FK。支持任意 Mixamo 角色，可由 AI ag… | [SAFE](https://agentskillshub.top/skill/squall01337/mixamo-llm-mocap/) |
+| [kevinbadi/blender-skills](https://github.com/kevinbadi/blender-skills) | 449 | Claude Code 的 Blender skill：3D 产品生成与摄像机动画工作流 | [SAFE](https://agentskillshub.top/skill/kevinbadi/blender-skills/) |
+| [codepawl/creator-generalist](https://github.com/codepawl/creator-generalist) | 411 | 让 AI agent 具备专业的 2D 和 3D 技能 | [SAFE](https://agentskillshub.top/skill/codepawl/creator-generalist/) |
+| [cth9191/blender-to-web](https://github.com/cth9191/blender-to-web) | 343 | 两个 agent skill：由 agent 团队根据数值文件构建精细 Blender 模型，再导入实时 Three.js 网页并保持原有外观。 | [SAFE](https://agentskillshub.top/skill/cth9191/blender-to-web/) |
+| [XliuXjianX/blender-production-skills](https://github.com/XliuXjianX/blender-production-skills) | 304 | Codex 的 Blender 生产级技能套件：建模、几何节点、模拟、材质、拓扑、场景验证与参考图重建。 | [SAFE](https://agentskillshub.top/skill/XliuXjianX/blender-production-skills/) |
+| [mromidev/claude-blender-skills](https://github.com/mromidev/claude-blender-skills) | 303 | Claude skill：逼真 Blender 动画的完整工作流及 YouTube 视频背后的实际脚本 | [SAFE](https://agentskillshub.top/skill/mromidev/claude-blender-skills/) |
 | [VxASI/blender-mcp-vxai](https://github.com/VxASI/blender-mcp-vxai) | 302 | Blender MCP VXAI 通过 MCP Client 用自然语言创建和修改3D模型、动画与场景。 | [SAFE](https://agentskillshub.top/skill/VxASI/blender-mcp-vxai/) |
-| [mromidev/claude-blender-skills](https://github.com/mromidev/claude-blender-skills) | 298 | Claude skill：逼真 Blender 动画的完整工作流及 YouTube 视频背后的实际脚本 | [SAFE](https://agentskillshub.top/skill/mromidev/claude-blender-skills/) |
-| [elithril/blender-kiln](https://github.com/elithril/blender-kiln) | 260 | Claude Code：描述物体或照片，在 Blender 做3D模型、角色动画，用于游戏、网页、AR、打印。3.0：Kiln Studio 本地查看检查修复… | [SAFE](https://agentskillshub.top/skill/elithril/blender-kiln/) |
-| [majidmanzarpour/blender-game-skills](https://github.com/majidmanzarpour/blender-game-skills) | 235 | Blender 游戏开发的 Claude Code agent skills：将概念图转为带绑定的游戏可用 3D 资产，并对照参考图测量。 | [SAFE](https://agentskillshub.top/skill/majidmanzarpour/blender-game-skills/) |
-| [HoldMyBeer-gg/blenderwright](https://github.com/HoldMyBeer-gg/blenderwright) | 230 | Blender 的 MCP server，提供建模、材质、渲染等数百种工具，由 Claude、Cursor、Codex、Ollama、llama.cpp 或任… | [SAFE](https://agentskillshub.top/skill/HoldMyBeer-gg/blenderwright/) |
-| [S4US/Roqer](https://github.com/S4US/Roqer) | 227 | 面向 Roblox Studio 的开源 AI agent，使用 ChatGPT/Claude 订阅或自定义 API 代你构建、编写脚本和测试。 | [SAFE](https://agentskillshub.top/skill/S4US/Roqer/) |
-| [RobLe3/cc-blender-skill](https://github.com/RobLe3/cc-blender-skill) | 224 | Claude Code skill：用自然语言驱动 Blender 5.x，含10个可链式加载 skill，覆盖建模、材质、灯光等，已验证6类场景。 | [SAFE](https://agentskillshub.top/skill/RobLe3/cc-blender-skill/) |
-| [samffprice/loopcut](https://github.com/samffprice/loopcut) | 188 | Loopcut：在 Blender 内运行的 AI agent，Blender 的一个 fork（GPL）。 | [SAFE](https://agentskillshub.top/skill/samffprice/loopcut/) |
-| [seehiong/blender-mcp-bridge](https://github.com/seehiong/blender-mcp-bridge) | 151 | MCP驱动Blender AI建模，含93个工具；Blender Studio含录放编辑器，支持Claude、Gemini、OpenRouter。 | [SAFE](https://agentskillshub.top/skill/seehiong/blender-mcp-bridge/) |
+| [elithril/blender-kiln](https://github.com/elithril/blender-kiln) | 261 | Claude Code：描述物体或照片，在 Blender 做3D模型、角色动画，用于游戏、网页、AR、打印。3.0：Kiln Studio 本地查看检查修复… | [SAFE](https://agentskillshub.top/skill/elithril/blender-kiln/) |
+| [majidmanzarpour/blender-game-skills](https://github.com/majidmanzarpour/blender-game-skills) | 237 | Blender 游戏开发的 Claude Code agent skills：将概念图转为带绑定的游戏可用 3D 资产，并对照参考图测量。 | [SAFE](https://agentskillshub.top/skill/majidmanzarpour/blender-game-skills/) |
+| [HoldMyBeer-gg/blenderwright](https://github.com/HoldMyBeer-gg/blenderwright) | 232 | Blender 的 MCP server，提供建模、材质、渲染等数百种工具，由 Claude、Cursor、Codex、Ollama、llama.cpp 或任… | [SAFE](https://agentskillshub.top/skill/HoldMyBeer-gg/blenderwright/) |
+| [RobLe3/cc-blender-skill](https://github.com/RobLe3/cc-blender-skill) | 226 | Claude Code skill：用自然语言驱动 Blender 5.x，含10个可链式加载 skill，覆盖建模、材质、灯光等，已验证6类场景。 | [SAFE](https://agentskillshub.top/skill/RobLe3/cc-blender-skill/) |
+| [S4US/Roqer](https://github.com/S4US/Roqer) | 226 | 面向 Roblox Studio 的开源 AI agent，使用 ChatGPT/Claude 订阅或自定义 API 代你构建、编写脚本和测试。 | [SAFE](https://agentskillshub.top/skill/S4US/Roqer/) |
+| [samffprice/loopcut](https://github.com/samffprice/loopcut) | 189 | Loopcut：在 Blender 内运行的 AI agent，Blender 的一个 fork（GPL）。 | [SAFE](https://agentskillshub.top/skill/samffprice/loopcut/) |
+| [seehiong/blender-mcp-bridge](https://github.com/seehiong/blender-mcp-bridge) | 152 | MCP驱动Blender AI建模，含93个工具；Blender Studio含录放编辑器，支持Claude、Gemini、OpenRouter。 | [SAFE](https://agentskillshub.top/skill/seehiong/blender-mcp-bridge/) |
+| [Rain-dust/paper-vinyl](https://github.com/Rain-dust/paper-vinyl) | 150 | 唱片折纸：可渲染的 Agent Skill，用于唱针触发的立体纸景、双轨提示和 Blender 短片。 | [SAFE](https://agentskillshub.top/skill/Rain-dust/paper-vinyl/) |
 | [AIGODLIKE/GenesisCore](https://github.com/AIGODLIKE/GenesisCore) | 144 | 支持 DeepSeek、Claude 等模型的 BlenderMCP 工具，集成到 Blender | [SAFE](https://agentskillshub.top/skill/AIGODLIKE/GenesisCore/) |
-| [k-telux/OpticalModeler](https://github.com/k-telux/OpticalModeler) | 142 | 受证据约束的 Agent Skill：将 2D 光子学示意图重建为可物理审计的 Blender 光学平台，包含 CAD、光路、机械结构和渲染证明。 | [SAFE](https://agentskillshub.top/skill/k-telux/OpticalModeler/) |
-| [Rain-dust/paper-vinyl](https://github.com/Rain-dust/paper-vinyl) | 138 | 唱片折纸：可渲染的 Agent Skill，用于唱针触发的立体纸景、双轨提示和 Blender 短片。 | [SAFE](https://agentskillshub.top/skill/Rain-dust/paper-vinyl/) |
-| [ifBars/blender-agent-studio](https://github.com/ifBars/blender-agent-studio) | 136 | 免费开源的 Blender AI 插件，支持 Codex、Claude Code 安装器、本地 MCP 工具、可编辑 .blend 文件和 Python 源码。 | [SAFE](https://agentskillshub.top/skill/ifBars/blender-agent-studio/) |
+| [k-telux/OpticalModeler](https://github.com/k-telux/OpticalModeler) | 143 | 受证据约束的 Agent Skill：将 2D 光子学示意图重建为可物理审计的 Blender 光学平台，包含 CAD、光路、机械结构和渲染证明。 | [SAFE](https://agentskillshub.top/skill/k-telux/OpticalModeler/) |
+| [ifBars/blender-agent-studio](https://github.com/ifBars/blender-agent-studio) | 137 | 免费开源的 Blender AI 插件，支持 Codex、Claude Code 安装器、本地 MCP 工具、可编辑 .blend 文件和 Python 源码。 | [SAFE](https://agentskillshub.top/skill/ifBars/blender-agent-studio/) |
 | [icesixgod/awesome-astra-blender-characters](https://github.com/icesixgod/awesome-astra-blender-characters) | 135 | 用于 Blender 角色创建与修复的 agent skill，支持九视图参考、面部与头发工作流及视觉验证。 | [SAFE](https://agentskillshub.top/skill/icesixgod/awesome-astra-blender-characters/) |
+| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | 131 | Rust 实现的 Blender MCP，工具调用快 20 倍。 | [SAFE](https://agentskillshub.top/skill/EL4CTEO/rust-blender-mcp/) |
 | [jangtrinh/design-os-3d-blender](https://github.com/jangtrinh/design-os-3d-blender) | 130 | Blender 5.2 的 AI agent 操作系统：bpy 知识库、AGENT_OK 执行契约、3D 打印生产门槛，以及键盘和桌面机器人实战构建。 | [SAFE](https://agentskillshub.top/skill/jangtrinh/design-os-3d-blender/) |
 | [dhakalnirajan/blender-open-mcp](https://github.com/dhakalnirajan/blender-open-mcp) | 127 | 使用开放权重模型的 Blender MCP | [SAFE](https://agentskillshub.top/skill/dhakalnirajan/blender-open-mcp/) |
 | [ProfRino/Blender-MCP-Assembly-Skill](https://github.com/ProfRino/Blender-MCP-Assembly-Skill) | 114 | Blender Assembly 是通过 MCP 在 Blender 中创建可靠 3D 模型的 skill，可规划连接、正确缩放基础体、避免圆柱体旋转错误、验… | [SAFE](https://agentskillshub.top/skill/ProfRino/Blender-MCP-Assembly-Skill/) |
-| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | 108 | Rust 实现的 Blender MCP，工具调用快 20 倍。 | [SAFE](https://agentskillshub.top/skill/EL4CTEO/rust-blender-mcp/) |
 | [FreedomIntelligence/BlenderLore](https://github.com/FreedomIntelligence/BlenderLore) | 104 | BlenderLore：从网络教程视频学习 3D 编程。 | [SAFE](https://agentskillshub.top/skill/FreedomIntelligence/BlenderLore/) |
 | [bpy-dev/blender-mcp](https://github.com/bpy-dev/blender-mcp) | 102 | Blender Lab MCP 的独立增强版：独立 bpy、运行时 API 文档和基准测试工具 | [SAFE](https://agentskillshub.top/skill/bpy-dev/blender-mcp/) |
 | [pranav-deshmukh/blender-mcp](https://github.com/pranav-deshmukh/blender-mcp) | 99 | Blender MCP：通过TCP上的JSON命令让LLM实时控制Blender的服务器。 | [SAFE](https://agentskillshub.top/skill/pranav-deshmukh/blender-mcp/) |
 | [3DSceneAgent/Vibe3DScene](https://github.com/3DSceneAgent/Vibe3DScene) | 96 | 创建自己的 3D 场景，将文字放置在任意位置。 | [SAFE](https://agentskillshub.top/skill/3DSceneAgent/Vibe3DScene/) |
 | [yoruuuchan/create-blender-story-video](https://github.com/yoruuuchan/create-blender-story-video) | 96 | 用于稳健 Blender 故事视频制作、监控、Resolve 剪辑与经校验 4K 交付的 Agent Skill | [SAFE](https://agentskillshub.top/skill/yoruuuchan/create-blender-story-video/) |
-| [CheshireJCat/blender](https://github.com/CheshireJCat/blender) | 84 | DeepSeek Harness 插件，支持 Blender 3D 建模、重建、渲染、验证和导出全流程 | [SAFE](https://agentskillshub.top/skill/CheshireJCat/blender/) |
-| [sunxiayi/make-blender-education-video-skill](https://github.com/sunxiayi/make-blender-education-video-skill) | 83 | 用 Blender 制作经事实核查的电影感教学视频的 Codex 和 Claude Code skill | [SAFE](https://agentskillshub.top/skill/sunxiayi/make-blender-education-video-skill/) |
+| [CheshireJCat/blender](https://github.com/CheshireJCat/blender) | 85 | DeepSeek Harness 插件，支持 Blender 3D 建模、重建、渲染、验证和导出全流程 | [SAFE](https://agentskillshub.top/skill/CheshireJCat/blender/) |
+| [sunxiayi/make-blender-education-video-skill](https://github.com/sunxiayi/make-blender-education-video-skill) | 84 | 用 Blender 制作经事实核查的电影感教学视频的 Codex 和 Claude Code skill | [SAFE](https://agentskillshub.top/skill/sunxiayi/make-blender-education-video-skill/) |
 | [sixtysevenlf/dsh-skill-blender-modeling](https://github.com/sixtysevenlf/dsh-skill-blender-modeling) | 82 | DSH skill v1.0：Blender装配，多 Agent、参考图还原、六坑、十道数值审计、23配方；dsh-blender-plugin v1.0.0 | [SAFE](https://agentskillshub.top/skill/sixtysevenlf/dsh-skill-blender-modeling/) |
 | [FishWoWater/trellis_blender](https://github.com/FishWoWater/trellis_blender) | 81 | TRELLIS 和 TRELLIS.2 的 Blender 插件（3D AIGC 模型、文本生成3D、图像生成3D） | [SAFE](https://agentskillshub.top/skill/FishWoWater/trellis_blender/) |
 | [mezallastudio/antigravity-blender-mcp](https://github.com/mezallastudio/antigravity-blender-mcp) | 78 | AI 驱动的 Blender MCP，适用于 Antigravity IDE | [SAFE](https://agentskillshub.top/skill/mezallastudio/antigravity-blender-mcp/) |
 | [dcc-mcp/dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender) | 75 | Blender MCP 插件，供 AI agent 通过类型化工具建模、编辑网格与 UV、绑定骨骼、制作材质并渲染场景。 | [SAFE](https://agentskillshub.top/skill/dcc-mcp/dcc-mcp-blender/) |
-| [PatrykIti/blender-ai-mcp](https://github.com/PatrykIti/blender-ai-mcp) | 72 | 项目已停止维护：面向生产的 Blender MCP 服务器，支持目标优先路由、精选工具、确定性验证和视觉辅助 3D 建模工作流。 | [SAFE](https://agentskillshub.top/skill/PatrykIti/blender-ai-mcp/) |
+| [PatrykIti/blender-ai-mcp](https://github.com/PatrykIti/blender-ai-mcp) | 73 | 项目已停止维护：面向生产的 Blender MCP 服务器，支持目标优先路由、精选工具、确定性验证和视觉辅助 3D 建模工作流。 | [SAFE](https://agentskillshub.top/skill/PatrykIti/blender-ai-mcp/) |
 | [Show2Instruct/ifc-bonsai-mcp](https://github.com/Show2Instruct/ifc-bonsai-mcp) | 72 | 通过 Bonsai 插件将 LLM 连接到 Blender 中基于 IFC 的 BIM 工作流的 MCP server。 | [SAFE](https://agentskillshub.top/skill/Show2Instruct/ifc-bonsai-mcp/) |
-| [sandraschi/blender-mcp](https://github.com/sandraschi/blender-mcp) | 70 | FastMCP驱动无头Blender：41工具、150+操作，支持网格/VSE/Grease Pencil、VRM、Gaussian splats。 | [SAFE](https://agentskillshub.top/skill/sandraschi/blender-mcp/) |
+| [sandraschi/blender-mcp](https://github.com/sandraschi/blender-mcp) | 71 | FastMCP驱动无头Blender：41工具、150+操作，支持网格/VSE/Grease Pencil、VRM、Gaussian splats。 | [SAFE](https://agentskillshub.top/skill/sandraschi/blender-mcp/) |
 | [WaiGenie/BlenderMCP-AI-AGNO-agent](https://github.com/WaiGenie/BlenderMCP-AI-AGNO-agent) | 64 | Blender MCP + AI AGNO多智能体制作系统，基于Google Gemini管理17个agent完成3D流程 | [SAFE](https://agentskillshub.top/skill/WaiGenie/BlenderMCP-AI-AGNO-agent/) |
-| [BetaVersionHQ/beta-version-blox-studio](https://github.com/BetaVersionHQ/beta-version-blox-studio) | 42 | 用 Claude Code 和 Blender 将创意或脚本制作成 9:16 方块风格 3D 动画短片。 | [SAFE](https://agentskillshub.top/skill/BetaVersionHQ/beta-version-blox-studio/) |
-| [BetaVersionHQ/beta-version-toon-studio](https://github.com/BetaVersionHQ/beta-version-toon-studio) | 41 | 用 Claude Code 和 Blender 将创意或脚本制作成 9:16 动画短片。 | [SAFE](https://agentskillshub.top/skill/BetaVersionHQ/beta-version-toon-studio/) |
-| [manfye/blender-film-making](https://github.com/manfye/blender-film-making) | 15 | Claude Code skills that make path-traced, scored animated shorts entirely from Python in headless Blender | [SAFE](https://agentskillshub.top/skill/manfye/blender-film-making/) |
-| [Guilherme-M-Mateus/keyframe-coach](https://github.com/Guilherme-M-Mateus/keyframe-coach) | 12 | 在 Blender 中制作游戏动画的 Claude Code skill：行走循环、检查及 Unity/Unreal/Godot 导出。 | [SAFE](https://agentskillshub.top/skill/Guilherme-M-Mateus/keyframe-coach/) |
+| [BetaVersionHQ/beta-version-toon-studio](https://github.com/BetaVersionHQ/beta-version-toon-studio) | 63 | 用 Claude Code 和 Blender 将创意或脚本制作成 9:16 动画短片。 | [SAFE](https://agentskillshub.top/skill/BetaVersionHQ/beta-version-toon-studio/) |
+| [BetaVersionHQ/beta-version-blox-studio](https://github.com/BetaVersionHQ/beta-version-blox-studio) | 44 | 用 Claude Code 和 Blender 将创意或脚本制作成 9:16 方块风格 3D 动画短片。 | [SAFE](https://agentskillshub.top/skill/BetaVersionHQ/beta-version-blox-studio/) |
+| [manfye/blender-film-making](https://github.com/manfye/blender-film-making) | 23 | Claude Code skills that make path-traced, scored animated shorts entirely from Python in headless Blender | [SAFE](https://agentskillshub.top/skill/manfye/blender-film-making/) |
+| [Guilherme-M-Mateus/keyframe-coach](https://github.com/Guilherme-M-Mateus/keyframe-coach) | 13 | 在 Blender 中制作游戏动画的 Claude Code skill：行走循环、检查及 Unity/Unreal/Godot 导出。 | [SAFE](https://agentskillshub.top/skill/Guilherme-M-Mateus/keyframe-coach/) |
 | [SamedVossberg/3d-brain-animations](https://github.com/SamedVossberg/3d-brain-animations) | 10 | 单提示词调用 200+ BrainGlobe 图谱（任意物种），输出 3D 脑区图和旋转发光动画；Blender 无头渲染，Claude Code skill。 | [SAFE](https://agentskillshub.top/skill/SamedVossberg/3d-brain-animations/) |
 | [nirholas/blender-mcp](https://github.com/nirholas/blender-mcp) | 5 | 无头驱动本机 Blender，支持 AI agent 检查、转换3D文件、内联预览、运行 bpy 脚本，并用 three.ws Forge 文生模型；支持 M… | [SAFE](https://agentskillshub.top/skill/nirholas/blender-mcp/) |
 
@@ -190,18 +190,18 @@
 | [Besty0728/Unity-Skills](https://github.com/Besty0728/Unity-Skills) | 2.0k | 专为 Unity 设计的 AI 自动化 skill | [SAFE](https://agentskillshub.top/skill/Besty0728/Unity-Skills/) |
 | [Unity-Technologies/skills](https://github.com/Unity-Technologies/skills) | 1.4k | 面向 Unity 工作流的 AI coding agents 可复用 skills 集合，包含 prompts、slash commands 和 tools | [SAFE](https://agentskillshub.top/skill/Unity-Technologies/skills/) |
 | [r1n7aro/Locus](https://github.com/r1n7aro/Locus) | 764 | 开源 Unity Dev Agent | [SAFE](https://agentskillshub.top/skill/r1n7aro/Locus/) |
-| [AnkleBreaker-Studio/unity-mcp-server](https://github.com/AnkleBreaker-Studio/unity-mcp-server) | 551 | Unity MCP Server：268 个工具，连接 Claude、Cursor 与 Unity Editor、Unity Hub，支持场景、组件、构建、性… | [SAFE](https://agentskillshub.top/skill/AnkleBreaker-Studio/unity-mcp-server/) |
+| [AnkleBreaker-Studio/unity-mcp-server](https://github.com/AnkleBreaker-Studio/unity-mcp-server) | 552 | Unity MCP Server：268 个工具，连接 Claude、Cursor 与 Unity Editor、Unity Hub，支持场景、组件、构建、性… | [SAFE](https://agentskillshub.top/skill/AnkleBreaker-Studio/unity-mcp-server/) |
 | [jackwrichards/UnityMCP](https://github.com/jackwrichards/UnityMCP) | 528 | UnityMCP：Unity 编辑器插件，实现 MCP，支持 AI 助手集成、状态监控、远程命令和日志。 | [SAFE](https://agentskillshub.top/skill/jackwrichards/UnityMCP/) |
 | [isuzu-shiranui/UnityMCP](https://github.com/isuzu-shiranui/UnityMCP) | 347 | 通过 AI agent 或终端驱动 Unity Editor。Editor 通过 HTTP 提供 MCP，无需第二个进程，isuzu-unity-cli 无需… | [SAFE](https://agentskillshub.top/skill/isuzu-shiranui/UnityMCP/) |
 | [FunplayAI/funplay-unity-mcp](https://github.com/FunplayAI/funplay-unity-mcp) | 339 | 面向 Unity Editor 的 MCP Server，支持 execute_code、prompts/resources、输入模拟、截图和 play mo… | [SAFE](https://agentskillshub.top/skill/FunplayAI/funplay-unity-mcp/) |
 | [AnkleBreaker-Studio/unity-mcp-plugin](https://github.com/AnkleBreaker-Studio/unity-mcp-plugin) | 259 | Unity MCP Plugin (UPM)：连接 AI 与 Unity Editor，提供268个工具，支持场景、组件、构建和性能分析。开源。 | [SAFE](https://agentskillshub.top/skill/AnkleBreaker-Studio/unity-mcp-plugin/) |
 | [liyingsong99/AIBridge](https://github.com/liyingsong99/AIBridge) | 230 | Unity 项目开发工具，整合本地工作流、AIBridge Skills、CLI 与 Runtime 工具、代码索引、视觉验证、输入模拟、Player 调试及… | [SAFE](https://agentskillshub.top/skill/liyingsong99/AIBridge/) |
 | [861172923/Unity-Skills](https://github.com/861172923/Unity-Skills) | 227 | Unity 技能 | [SAFE](https://agentskillshub.top/skill/861172923/Unity-Skills/) |
-| [Glade-tool/glade-mcp](https://github.com/Glade-tool/glade-mcp) | 199 | MCP连接Claude Code、Cursor、Windsurf至Unity/Godot，含275+工具、编辑器提示词、项目上下文、脚本语义搜索和skill校… | [SAFE](https://agentskillshub.top/skill/Glade-tool/glade-mcp/) |
+| [Glade-tool/glade-mcp](https://github.com/Glade-tool/glade-mcp) | 198 | MCP连接Claude Code、Cursor、Windsurf至Unity/Godot，含275+工具、编辑器提示词、项目上下文、脚本语义搜索和skill校… | [SAFE](https://agentskillshub.top/skill/Glade-tool/glade-mcp/) |
 | [CoplayDev/coplay-unity-plugin](https://github.com/CoplayDev/coplay-unity-plugin) | 165 | 用于 Coplay 的 Unity 插件 | [SAFE](https://agentskillshub.top/skill/CoplayDev/coplay-unity-plugin/) |
 | [quazaai/UnityMCPIntegration](https://github.com/quazaai/UnityMCPIntegration) | 153 | 让 AI Agent 控制 Unity | [SAFE](https://agentskillshub.top/skill/quazaai/UnityMCPIntegration/) |
 | [IvanMurzak/Unity-AI-Animation](https://github.com/IvanMurzak/Unity-AI-Animation) | 123 | Unity Animation 的 MCP 工具：用 AI 创建和编辑动画片段与 Animator。 | [SAFE](https://agentskillshub.top/skill/IvanMurzak/Unity-AI-Animation/) |
-| [MRCalderon3D/everything-game-dev-code](https://github.com/MRCalderon3D/everything-game-dev-code) | 116 | 开发脚手架：42代理、51命令、86技能；UnityUnrealGodotHTML；Claude Code、Codex、Cursor、OpenCode、Kiro | [SAFE](https://agentskillshub.top/skill/MRCalderon3D/everything-game-dev-code/) |
+| [MRCalderon3D/everything-game-dev-code](https://github.com/MRCalderon3D/everything-game-dev-code) | 117 | 开发脚手架：42代理、51命令、86技能；UnityUnrealGodotHTML；Claude Code、Codex、Cursor、OpenCode、Kiro | [SAFE](https://agentskillshub.top/skill/MRCalderon3D/everything-game-dev-code/) |
 | [TomLeeLive/openclaw-unity-plugin](https://github.com/TomLeeLive/openclaw-unity-plugin) | 107 | 55 个 MCP 工具供 MCP AI agent 控制 Unity Editor，管理场景、对象、资源、测试和构建；含 OpenClaw 网关，支持远程聊天。 | [SAFE](https://agentskillshub.top/skill/TomLeeLive/openclaw-unity-plugin/) |
 | [codemaestroai/advanced-unity-mcp](https://github.com/codemaestroai/advanced-unity-mcp) | 95 | Code Maestro 的 Advanced Unity MCP 公共仓库。 | [SAFE](https://agentskillshub.top/skill/codemaestroai/advanced-unity-mcp/) |
 | [killop/puerts-unity-mcp](https://github.com/killop/puerts-unity-mcp) | 82 | 基于 tencent puerts 的 unity-mcp，在手机和 Unity 编辑器中用 JS/TS 调用 C# | [SAFE](https://agentskillshub.top/skill/killop/puerts-unity-mcp/) |
@@ -226,20 +226,20 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [htdt/godogen](https://github.com/htdt/godogen) | 7.5k | 使用 Claude Code 和 Codex 自主开发 Godot、Bevy 和 Babylon.js 游戏 | [SAFE](https://agentskillshub.top/skill/htdt/godogen/) |
+| [htdt/godogen](https://github.com/htdt/godogen) | 7.6k | 使用 Claude Code 和 Codex 自主开发 Godot、Bevy 和 Babylon.js 游戏 | [SAFE](https://agentskillshub.top/skill/htdt/godogen/) |
 | [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai) | 3.9k | Godot 引擎的 MCP 服务器和 AI 工具，支持 Snap 安装。 | [SAFE](https://agentskillshub.top/skill/hi-godot/godot-ai/) |
 | [jame581/GodotPrompter](https://github.com/jame581/GodotPrompter) | 1.0k | 面向 Godot 4.x 的 agent skill 框架，为 AI coding agents 提供领域专用 skill（Claude Code、Copil… | [SAFE](https://agentskillshub.top/skill/jame581/GodotPrompter/) |
-| [yurineko73/Godot-MCP-Native](https://github.com/yurineko73/Godot-MCP-Native) | 889 | 支持 Godot 的 MCP 插件，使用原生 HTTP 实现 MCP Server，支持常见操作和多种 AI 工具调用 | [SAFE](https://agentskillshub.top/skill/yurineko73/Godot-MCP-Native/) |
-| [youichi-uda/godot-mcp-pro](https://github.com/youichi-uda/godot-mcp-pro) | 650 | 162 个 MCP 工具用于 AI 驱动的 Godot 4 开发：场景、动画、3D、物理、粒子、音频、着色器、输入、分析、导航、测试等。一次性 $15。 | [SAFE](https://agentskillshub.top/skill/youichi-uda/godot-mcp-pro/) |
+| [yurineko73/Godot-MCP-Native](https://github.com/yurineko73/Godot-MCP-Native) | 890 | 支持 Godot 的 MCP 插件，使用原生 HTTP 实现 MCP Server，支持常见操作和多种 AI 工具调用 | [SAFE](https://agentskillshub.top/skill/yurineko73/Godot-MCP-Native/) |
+| [youichi-uda/godot-mcp-pro](https://github.com/youichi-uda/godot-mcp-pro) | 651 | 162 个 MCP 工具用于 AI 驱动的 Godot 4 开发：场景、动画、3D、物理、粒子、音频、着色器、输入、分析、导航、测试等。一次性 $15。 | [SAFE](https://agentskillshub.top/skill/youichi-uda/godot-mcp-pro/) |
 | [ee0pdt/Godot-MCP](https://github.com/ee0pdt/Godot-MCP) | 625 | 用于 Godot 的 MCP，可借助 Claude 等工具创建和编辑游戏 | [SAFE](https://agentskillshub.top/skill/ee0pdt/Godot-MCP/) |
-| [DaxianLee/godot-mcp](https://github.com/DaxianLee/godot-mcp) | 556 | 支持 Godot 开源引擎的 MCP 插件，提供常见操作和一键服务配置 | [SAFE](https://agentskillshub.top/skill/DaxianLee/godot-mcp/) |
-| [tugcantopaloglu/godot-mcp](https://github.com/tugcantopaloglu/godot-mcp) | 552 | 用于完整控制 Godot 4.x 引擎的 MCP server：157 个工具，支持 AI 游戏开发（GDScript 和 C#/.NET）。已在 Godot… | [SAFE](https://agentskillshub.top/skill/tugcantopaloglu/godot-mcp/) |
+| [DaxianLee/godot-mcp](https://github.com/DaxianLee/godot-mcp) | 557 | 支持 Godot 开源引擎的 MCP 插件，提供常见操作和一键服务配置 | [SAFE](https://agentskillshub.top/skill/DaxianLee/godot-mcp/) |
+| [tugcantopaloglu/godot-mcp](https://github.com/tugcantopaloglu/godot-mcp) | 554 | 用于完整控制 Godot 4.x 引擎的 MCP server：157 个工具，支持 AI 游戏开发（GDScript 和 C#/.NET）。已在 Godot… | [SAFE](https://agentskillshub.top/skill/tugcantopaloglu/godot-mcp/) |
 | [tomyud1/godot-mcp](https://github.com/tomyud1/godot-mcp) | 459 | 用于 AI 辅助游戏开发的 MCP 服务器和 Godot 插件 | [SAFE](https://agentskillshub.top/skill/tomyud1/godot-mcp/) |
-| [IvanMurzak/Godot-MCP](https://github.com/IvanMurzak/Godot-MCP) | 401 | Godot-MCP——为 Godot Engine 集成 Model Context Protocol (MCP)，提供 C# Godot Editor AI… | [SAFE](https://agentskillshub.top/skill/IvanMurzak/Godot-MCP/) |
+| [IvanMurzak/Godot-MCP](https://github.com/IvanMurzak/Godot-MCP) | 403 | Godot-MCP——为 Godot Engine 集成 Model Context Protocol (MCP)，提供 C# Godot Editor AI… | [SAFE](https://agentskillshub.top/skill/IvanMurzak/Godot-MCP/) |
 | [HaD0Yun/Doyunha-Gopeak](https://github.com/HaD0Yun/Doyunha-Gopeak) | 277 | GoPeak：Godot Engine MCP server，含95+工具：场景管理、GDScript LSP、DAP调试、截图、输入注入、ClassDB检查… | [SAFE](https://agentskillshub.top/skill/HaD0Yun/Doyunha-Gopeak/) |
-| [kanaworksai-hue/effekseer-vfx-skill](https://github.com/kanaworksai-hue/effekseer-vfx-skill) | 212 | 实时游戏 VFX Agent skills：程序化 Effekseer 特效、视频模型 flipbook，或两者兼有，适用于 Godot、Unity（Clau… | [SAFE](https://agentskillshub.top/skill/kanaworksai-hue/effekseer-vfx-skill/) |
+| [kanaworksai-hue/effekseer-vfx-skill](https://github.com/kanaworksai-hue/effekseer-vfx-skill) | 215 | 实时游戏 VFX Agent skills：程序化 Effekseer 特效、视频模型 flipbook，或两者兼有，适用于 Godot、Unity（Clau… | [SAFE](https://agentskillshub.top/skill/kanaworksai-hue/effekseer-vfx-skill/) |
 | [satelliteoflove/godot-mcp](https://github.com/satelliteoflove/godot-mcp) | 196 | 让 AI 助手在 Godot 编辑器中拥有视觉和操作能力：场景编辑、输入注入、确定性测试及实时游戏状态 | [SAFE](https://agentskillshub.top/skill/satelliteoflove/godot-mcp/) |
-| [NPGameDev/godot-mcp-toolkit](https://github.com/NPGameDev/godot-mcp-toolkit) | 165 | Godot 4.2+ 编辑器插件，支持 AI coding assistants 通过 MCP 操作场景、脚本、节点和 playtests，覆盖150+项操作… | [SAFE](https://agentskillshub.top/skill/NPGameDev/godot-mcp-toolkit/) |
+| [NPGameDev/godot-mcp-toolkit](https://github.com/NPGameDev/godot-mcp-toolkit) | 167 | Godot 4.2+ 编辑器插件，支持 AI coding assistants 通过 MCP 操作场景、脚本、节点和 playtests，覆盖150+项操作… | [SAFE](https://agentskillshub.top/skill/NPGameDev/godot-mcp-toolkit/) |
 | [Erodenn/godot-mcp-runtime](https://github.com/Erodenn/godot-mcp-runtime) | 108 | 轻量级 TypeScript MCP 服务器，让 AI 助手驱动 Godot 4.x 游戏引擎。 | [SAFE](https://agentskillshub.top/skill/Erodenn/godot-mcp-runtime/) |
 | [3ddelano/gdai-mcp-plugin-godot](https://github.com/3ddelano/gdai-mcp-plugin-godot) | 104 | Godot Engine 的 MCP server 集成，支持 Claude、Cursor、Windsurf、VSCode 等创建场景、资源、脚本并读取错误。 | [SAFE](https://agentskillshub.top/skill/3ddelano/gdai-mcp-plugin-godot/) |
 | [bradypp/godot-mcp](https://github.com/bradypp/godot-mcp) | 90 | 用于与 Godot 游戏引擎交互的 Model Context Protocol（MCP）服务器。 | [SAFE](https://agentskillshub.top/skill/bradypp/godot-mcp/) |
@@ -248,7 +248,7 @@
 | [salvo10f/godotiq](https://github.com/salvo10f/godotiq) | 56 | 用于 AI 辅助 Godot 4 开发的 MCP 服务器，提供 35 个工具，支持空间分析、代码理解、流程追踪和可视化调试。 | [SAFE](https://agentskillshub.top/skill/salvo10f/godotiq/) |
 | [Derfirm/godot-mcp](https://github.com/Derfirm/godot-mcp) | 55 | 用于与 Godot 游戏引擎交互的 MCP 服务器，可启动编辑器、运行项目、捕获调试输出并控制项目执行。 | [SAFE](https://agentskillshub.top/skill/Derfirm/godot-mcp/) |
 | [Dokujaa/Godot-MCP](https://github.com/Dokujaa/Godot-MCP) | 55 | 利用 Claude 的 Godot MCP | [SAFE](https://agentskillshub.top/skill/Dokujaa/Godot-MCP/) |
-| [undeadpickle/image-to-3d-rebuild](https://github.com/undeadpickle/image-to-3d-rebuild) | 11 | Claude Code skill：将图像转为动画 3D 资产（AI 扫描参考、Godot 重建、烘焙贴图、网页查看器） | [SAFE](https://agentskillshub.top/skill/undeadpickle/image-to-3d-rebuild/) |
+| [undeadpickle/image-to-3d-rebuild](https://github.com/undeadpickle/image-to-3d-rebuild) | 12 | Claude Code skill：将图像转为动画 3D 资产（AI 扫描参考、Godot 重建、烘焙贴图、网页查看器） | [SAFE](https://agentskillshub.top/skill/undeadpickle/image-to-3d-rebuild/) |
 | [TheMarco/godot-game-skills](https://github.com/TheMarco/godot-game-skills) | 5 | 用于构建、调试和验证 Godot 游戏的实用 agent 技能。 | [SAFE](https://agentskillshub.top/skill/TheMarco/godot-game-skills/) |
 
 <a id="type-unreal"></a>
@@ -269,11 +269,11 @@
 | [flopperam/unreal-engine-mcp](https://github.com/flopperam/unreal-engine-mcp) | 1.1k | 此 MCP 现由 Aura 所有！试用 Unreal Engine 的 AI agent：https://www.tryaura.dev/ | [SAFE](https://agentskillshub.top/skill/flopperam/unreal-engine-mcp/) |
 | [Natfii/UnrealClaude](https://github.com/Natfii/UnrealClaude) | 1.1k | Unreal Engine 5.7 的 Claude Code CLI 集成，在编辑器中结合内置 UE5.7 文档提供 AI 编程辅助。 | [CAUTION](https://agentskillshub.top/skill/Natfii/UnrealClaude/) |
 | [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp) | 1.1k | 基于原生 C++ Automation Bridge 插件，让 AI 助手通过 MCP 控制 Unreal Engine 的服务器。 | [SAFE](https://agentskillshub.top/skill/ChiR24/Unreal_mcp/) |
-| [kevinpbuckley/VibeUE](https://github.com/kevinpbuckley/VibeUE) | 847 | Unreal Engine Vibe Coding 工具 | [SAFE](https://agentskillshub.top/skill/kevinpbuckley/VibeUE/) |
+| [kevinpbuckley/VibeUE](https://github.com/kevinpbuckley/VibeUE) | 848 | Unreal Engine Vibe Coding 工具 | [SAFE](https://agentskillshub.top/skill/kevinpbuckley/VibeUE/) |
 | [kvick-games/UnrealMCP](https://github.com/kvick-games/UnrealMCP) | 616 | MCP，让 AI agent 控制 Unreal | [SAFE](https://agentskillshub.top/skill/kvick-games/UnrealMCP/) |
 | [db-lyon/ue-mcp](https://github.com/db-lyon/ue-mcp) | 537 | 完整的 Unreal Engine 开发工具包，以 MCP 工具形式提供。 | [SAFE](https://agentskillshub.top/skill/db-lyon/ue-mcp/) |
 | [VedantRGosavi/UE5-MCP](https://github.com/VedantRGosavi/UE5-MCP) | 438 | 用于 Unreal Engine 5 的 MCP | [SAFE](https://agentskillshub.top/skill/VedantRGosavi/UE5-MCP/) |
-| [tumourlove/monolith](https://github.com/tumourlove/monolith) | 385 | Unreal Engine 5.7/5.8 MCP：AI读写资源，含Reflection Intelligence；C++，无Python。 | [SAFE](https://agentskillshub.top/skill/tumourlove/monolith/) |
+| [tumourlove/monolith](https://github.com/tumourlove/monolith) | 387 | Unreal Engine 5.7/5.8 MCP：AI读写资源，含Reflection Intelligence；C++，无Python。 | [SAFE](https://agentskillshub.top/skill/tumourlove/monolith/) |
 | [wellingfeng/UltraGameStudio](https://github.com/wellingfeng/UltraGameStudio) | 351 | UltraGameStudio - 用于游戏开发的 AI 编程 agent：引擎工作流、玩法代码和资源生成。 | [SAFE](https://agentskillshub.top/skill/wellingfeng/UltraGameStudio/) |
 | [per-simmons/unreal-agent-harness](https://github.com/per-simmons/unreal-agent-harness) | 222 | Unreal MCP 在 Unreal Engine 5.8 构建城市：PCG/Blender，含玻璃城、Art-Deco、Cesium 纽约。 | [SAFE](https://agentskillshub.top/skill/per-simmons/unreal-agent-harness/) |
 | [softdaddy-o/soft-ue-cli](https://github.com/softdaddy-o/soft-ue-cli) | 217 | Python CLI/UE 插件让 Claude Code 控制 Unreal Engine：生成 actor、编辑蓝图、调用函数、截图；进程内 HTTP b… | [SAFE](https://agentskillshub.top/skill/softdaddy-o/soft-ue-cli/) |
@@ -304,22 +304,23 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
+| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 10.9k | 用纯 Rust 重写的 1.2 MB 无头 Blender，面向 AI agent，包含 3D B-rep 建模引擎、CLI 和 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/wrong-nebula/forma/) |
 | [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp) | 3.6k | FreeCAD MCP（Model Context Protocol）服务器 | [SAFE](https://agentskillshub.top/skill/neka-nat/freecad-mcp/) |
 | [wzyn20051216/solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) | 3.0k | 用于 agent 驱动桌面 CAD 自动化的 AI skill + MCP 工具包。 | [SAFE](https://agentskillshub.top/skill/wzyn20051216/solidworks-automation-skill/) |
 | [jingcheng-chen/rhinomcp](https://github.com/jingcheng-chen/rhinomcp) | 1.3k | RhinoMCP 通过 Model Context Protocol（MCP）将 Rhino 3D 连接到 AI Agent | [SAFE](https://agentskillshub.top/skill/jingcheng-chen/rhinomcp/) |
 | [ghbalf/freecad-ai](https://github.com/ghbalf/freecad-ai) | 651 | FreeCAD 的 AI 助手工作台，用自然语言生成 3D 模型 | [SAFE](https://agentskillshub.top/skill/ghbalf/freecad-ai/) |
-| [Kai-Jungsthoefel/SOMA](https://github.com/Kai-Jungsthoefel/SOMA) | 598 | 使用 CadQuery 与任意编程 agent 设计参数化 3D 模型的桌面应用 | [SAFE](https://agentskillshub.top/skill/Kai-Jungsthoefel/SOMA/) |
-| [anteloc/ldraw-nova](https://github.com/anteloc/ldraw-nova) | 588 | 用于生成式 LEGO 模型构建的 agent 工具，基于 Astra 和 Opus 5.5，由 Jev 驱动 | [SAFE](https://agentskillshub.top/skill/anteloc/ldraw-nova/) |
+| [Kai-Jungsthoefel/SOMA](https://github.com/Kai-Jungsthoefel/SOMA) | 601 | 使用 CadQuery 与任意编程 agent 设计参数化 3D 模型的桌面应用 | [SAFE](https://agentskillshub.top/skill/Kai-Jungsthoefel/SOMA/) |
+| [anteloc/ldraw-nova](https://github.com/anteloc/ldraw-nova) | 589 | 用于生成式 LEGO 模型构建的 agent 工具，基于 Astra 和 Opus 5.5，由 Jev 驱动 | [SAFE](https://agentskillshub.top/skill/anteloc/ldraw-nova/) |
 | [SpatiaOS/Procedura](https://github.com/SpatiaOS/Procedura) | 503 | 通过程序化控制进行 agent 3D 建模，将文本提示转为可编辑的参数化程序，可选配各部件的材质和关节运动。 | [SAFE](https://agentskillshub.top/skill/SpatiaOS/Procedura/) |
-| [leandrodaf/3d-new-era-ai](https://github.com/leandrodaf/3d-new-era-ai) | 301 | Rust 开源家居设计与户型图编辑器（Sweet Home 3D 替代品），内置 MCP：AI agent 可在本机实时绘墙、布置房间、检查采光和人体工学并渲… | [SAFE](https://agentskillshub.top/skill/leandrodaf/3d-new-era-ai/) |
-| [spkane/freecad-addon-robust-mcp-server](https://github.com/spkane/freecad-addon-robust-mcp-server) | 283 | FreeCAD Robust MCP 服务器及 MCP Bridge Workbench/Addon | [SAFE](https://agentskillshub.top/skill/spkane/freecad-addon-robust-mcp-server/) |
-| [codeofaxel/Kiln](https://github.com/codeofaxel/Kiln) | 266 | Kiln 是开源 3D 打印 MCP server，供 ChatGPT、Claude、Codex 等 AI agents 设计、切片和打印；支持 Git 式分… | [SAFE](https://agentskillshub.top/skill/codeofaxel/Kiln/) |
-| [jdilla1277/agentcad](https://github.com/jdilla1277/agentcad) | 236 | 用于 AI agents 的 CAD CLI 和 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/jdilla1277/agentcad/) |
+| [leandrodaf/3d-new-era-ai](https://github.com/leandrodaf/3d-new-era-ai) | 306 | Rust 开源家居设计与户型图编辑器（Sweet Home 3D 替代品），内置 MCP：AI agent 可在本机实时绘墙、布置房间、检查采光和人体工学并渲… | [SAFE](https://agentskillshub.top/skill/leandrodaf/3d-new-era-ai/) |
+| [spkane/freecad-addon-robust-mcp-server](https://github.com/spkane/freecad-addon-robust-mcp-server) | 286 | FreeCAD Robust MCP 服务器及 MCP Bridge Workbench/Addon | [SAFE](https://agentskillshub.top/skill/spkane/freecad-addon-robust-mcp-server/) |
+| [codeofaxel/Kiln](https://github.com/codeofaxel/Kiln) | 267 | Kiln 是开源 3D 打印 MCP server，供 ChatGPT、Claude、Codex 等 AI agents 设计、切片和打印；支持 Git 式分… | [SAFE](https://agentskillshub.top/skill/codeofaxel/Kiln/) |
+| [jdilla1277/agentcad](https://github.com/jdilla1277/agentcad) | 237 | 用于 AI agents 的 CAD CLI 和 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/jdilla1277/agentcad/) |
 | [bonninr/freecad_mcp](https://github.com/bonninr/freecad_mcp) | 230 | FreecadMCP 通过 MCP 连接 Freecad、Claude AI 和 Cursor，支持提示词辅助 CAD 3D 设计。 | [SAFE](https://agentskillshub.top/skill/bonninr/freecad_mcp/) |
-| [Cai-aa/CAD-Agent-Hub](https://github.com/Cai-aa/CAD-Agent-Hub) | 222 | CATIA、SolidWorks、Siemens NX 和 Autodesk Fusion 的 MCP 服务器与自动化桥接工具 | [SAFE](https://agentskillshub.top/skill/Cai-aa/CAD-Agent-Hub/) |
-| [jhacksman/OpenSCAD-MCP-Server](https://github.com/jhacksman/OpenSCAD-MCP-Server) | 220 | Devin 尝试创建 OpenSCAD MCP Server，根据用户提示生成预览图和 3D 文件。 | [SAFE](https://agentskillshub.top/skill/jhacksman/OpenSCAD-MCP-Server/) |
-| [pzfreo/build123d-mcp](https://github.com/pzfreo/build123d-mcp) | 185 | 用于 build123d 的 MCP server，帮助 AI 创建 3D CAD 模型 | [SAFE](https://agentskillshub.top/skill/pzfreo/build123d-mcp/) |
-| [RobertCoop/openscad-mcp](https://github.com/RobertCoop/openscad-mcp) | 181 | 用于 OpenSCAD 三维建模和渲染的模型上下文协议（MCP）服务器 | [SAFE](https://agentskillshub.top/skill/RobertCoop/openscad-mcp/) |
+| [Cai-aa/CAD-Agent-Hub](https://github.com/Cai-aa/CAD-Agent-Hub) | 223 | CATIA、SolidWorks、Siemens NX 和 Autodesk Fusion 的 MCP 服务器与自动化桥接工具 | [SAFE](https://agentskillshub.top/skill/Cai-aa/CAD-Agent-Hub/) |
+| [jhacksman/OpenSCAD-MCP-Server](https://github.com/jhacksman/OpenSCAD-MCP-Server) | 221 | Devin 尝试创建 OpenSCAD MCP Server，根据用户提示生成预览图和 3D 文件。 | [SAFE](https://agentskillshub.top/skill/jhacksman/OpenSCAD-MCP-Server/) |
+| [pzfreo/build123d-mcp](https://github.com/pzfreo/build123d-mcp) | 186 | 用于 build123d 的 MCP server，帮助 AI 创建 3D CAD 模型 | [SAFE](https://agentskillshub.top/skill/pzfreo/build123d-mcp/) |
+| [RobertCoop/openscad-mcp](https://github.com/RobertCoop/openscad-mcp) | 182 | 用于 OpenSCAD 三维建模和渲染的模型上下文协议（MCP）服务器 | [SAFE](https://agentskillshub.top/skill/RobertCoop/openscad-mcp/) |
 | [ReshefElisha/jarvis-onshape-mcp](https://github.com/ReshefElisha/jarvis-onshape-mcp) | 177 | Jarvis Onshape MCP——驱动真实 Onshape CAD 的 Claude Code 插件，含视觉分解 skill、如实反馈、参数化迭代与 F… | [SAFE](https://agentskillshub.top/skill/ReshefElisha/jarvis-onshape-mcp/) |
 | [contextform/freecad-mcp](https://github.com/contextform/freecad-mcp) | 145 | FreeCAD MCP - 开源的 Model Context Protocol 服务器，用于自动化 FreeCAD | [SAFE](https://agentskillshub.top/skill/contextform/freecad-mcp/) |
 | [armpro24-blip/cad-cae-copilot](https://github.com/armpro24-blip/cad-cae-copilot) | 107 | CAD/CAE Copilot：AI agent 工作台，支持文本生成 CAD/CAE、build123d/OpenCASCADE 几何、稳定拓扑和 MCP工… | [SAFE](https://agentskillshub.top/skill/armpro24-blip/cad-cae-copilot/) |
@@ -328,8 +329,9 @@
 | [blwfish/freecad-mcp](https://github.com/blwfish/freecad-mcp) | 69 | FreeCAD 的 MCP server，提供 32 个工具辅助 AI 进行 3D CAD 建模 | [SAFE](https://agentskillshub.top/skill/blwfish/freecad-mcp/) |
 | [Misterbra/fusion360-claude-ultimate](https://github.com/Misterbra/fusion360-claude-ultimate) | 63 | 通过 Claude Desktop 使用 MCP（Model Context Protocol）用自然语言控制 Fusion 360，创建、操作和修改 3D… | [SAFE](https://agentskillshub.top/skill/Misterbra/fusion360-claude-ultimate/) |
 | [Svetlana-DAO-LLC/cad-agent](https://github.com/Svetlana-DAO-LLC/cad-agent) | 61 | AI驱动的3D打印CAD建模（build123d + MCP） | [SAFE](https://agentskillshub.top/skill/Svetlana-DAO-LLC/cad-agent/) |
-| [laszapens/Atta](https://github.com/laszapens/Atta) | 55 | 面向 LLM 的参数化 CAD 内核：规范驱动几何、实测事实、三态验证，基于 Blender 交付 | [SAFE](https://agentskillshub.top/skill/laszapens/Atta/) |
+| [laszapens/Atta](https://github.com/laszapens/Atta) | 57 | 面向 LLM 的参数化 CAD 内核：规范驱动几何、实测事实、三态验证，基于 Blender 交付 | [SAFE](https://agentskillshub.top/skill/laszapens/Atta/) |
 | [NeonGlay/inventor-mcp](https://github.com/NeonGlay/inventor-mcp) | 53 | Autodesk Inventor 参数化 3D 建模 MCP server，用自然语言驱动 Inventor，包含 Agent Skills 和未公开的 I… | [SAFE](https://agentskillshub.top/skill/NeonGlay/inventor-mcp/) |
+| [joeseesun/qiaomu-3d](https://github.com/joeseesun/qiaomu-3d) | 35 | 内置 Rust/WASM 无头引擎 Forma，无需 Blender 即可由文本生成水密 3D 模型，支持参数化建模、PNG 渲染、多格式导出与 3D 网页。 | [SAFE](https://agentskillshub.top/skill/joeseesun/qiaomu-3d/) |
 | [SmartAI/Chamfer](https://github.com/SmartAI/Chamfer) | 10 | 可靠的文本/图像转 CAD Agent 框架，支持不同 MCP 和 LLM | [SAFE](https://agentskillshub.top/skill/SmartAI/Chamfer/) |
 | [EYamanS/chisel](https://github.com/EYamanS/chisel) | 7 | 支持 AI agents 从基本体和布尔 CSG 构建、编辑、渲染并导出真实 3D 模型的 MCP server。无头、无需 GPU。 | [SAFE](https://agentskillshub.top/skill/EYamanS/chisel/) |
 | [zhicwan/manifold3d-mcp](https://github.com/zhicwan/manifold3d-mcp) | 5 | 面向3D打印的文本转CAD与AI 3D建模，用 GitHub Copilot 或 Claude Code 创建可编辑参数化模型并预览导出 3MF/GLB。 | [SAFE](https://agentskillshub.top/skill/zhicwan/manifold3d-mcp/) |
@@ -366,37 +368,37 @@
 | [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) | 3.4k | 用于构建可玩、精致的 Three.js 浏览器游戏的 agent skills，涵盖玩法、AAA 风格图形、UI、QA，以及可选的 AI 生成 3D、图像和音… | [SAFE](https://agentskillshub.top/skill/majidmanzarpour/threejs-game-skills/) |
 | [achimala/dream-loop](https://github.com/achimala/dream-loop) | 2.7k | 使用 Blender、image gen 和 subagent critic 制作 3D 视觉效果的 agent skill | [SAFE](https://agentskillshub.top/skill/achimala/dream-loop/) |
 | [vinhhien112/img2obj](https://github.com/vinhhien112/img2obj) | 1.7k | 将附加物体图像转换为仅代码、可制作动画的程序化 Three.js 模型的 Codex 插件。 | [SAFE](https://agentskillshub.top/skill/vinhhien112/img2obj/) |
-| [viettranx/3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max) | 1.6k | 创意3D可视化agent skill：将想法转为Three.js/Blender场景。Claude Code+Codex插件，含223个配方、440条知识记录… | [SAFE](https://agentskillshub.top/skill/viettranx/3dviz-pro-max/) |
+| [viettranx/3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max) | 1.7k | 创意3D可视化agent skill：将想法转为Three.js/Blender场景。Claude Code+Codex插件，含223个配方、440条知识记录… | [SAFE](https://agentskillshub.top/skill/viettranx/3dviz-pro-max/) |
 | [dgreenheck/webgpu-claude-skill](https://github.com/dgreenheck/webgpu-claude-skill) | 1.3k | 用于使用 Three.js 开发 WebGPU 应用的 Claude skill | [SAFE](https://agentskillshub.top/skill/dgreenheck/webgpu-claude-skill/) |
 | [codepawl/crucible](https://github.com/codepawl/crucible) | 1.1k | 由 AI agent 驱动的 3D 引擎 | [SAFE](https://agentskillshub.top/skill/codepawl/crucible/) |
 | [scottstts/Threejs-Awesome-Graphics-Agent-Skills](https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills) | 1.1k | 用于为场景和游戏制作图形的 three.js agent skill | [SAFE](https://agentskillshub.top/skill/scottstts/Threejs-Awesome-Graphics-Agent-Skills/) |
-| [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 875 | Inkworks：用于工程图纸风格交互式 3D 原理解析页面的 agent skill。 | [SAFE](https://agentskillshub.top/skill/Moh4696/inkworks-skill/) |
-| [lhlGitHub/threejs-architecture-effects](https://github.com/lhlGitHub/threejs-architecture-effects) | 819 | 使用 Three.js 构建可交互、自组装 3D 建筑的 Agent Skill | [SAFE](https://agentskillshub.top/skill/lhlGitHub/threejs-architecture-effects/) |
-| [sloemo01/diorama](https://github.com/sloemo01/diorama) | 806 | 立体场景 Playbook 与 Three.js 套件：像素画、描边卡通或像素+描边；外观与模型双入口；自由环绕、调色板吸附、墨线；玩具角色动画；逐实体帧级质… | [SAFE](https://agentskillshub.top/skill/sloemo01/diorama/) |
-| [AirsupHQ/machine-skill](https://github.com/AirsupHQ/machine-skill) | 787 | 一行描述任意机器，Claude 生成单文件 HTML 写实物理交互模拟及发布用视频。开源 Claude Code skill。 | [SAFE](https://agentskillshub.top/skill/AirsupHQ/machine-skill/) |
-| [HRuiCcc/RuiC-card-skill](https://github.com/HRuiCcc/RuiC-card-skill) | 721 | 通用 Agent Skill：一句话生成交互式 3D 全息闪卡网页，支持层次视差，附可编辑 Blender 工程 | [SAFE](https://agentskillshub.top/skill/HRuiCcc/RuiC-card-skill/) |
-| [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) | 675 | 8个3D/动画网站agent skill，适用于Claude Code、Codex、Cursor、Gemini CLI。 | [SAFE](https://agentskillshub.top/skill/Moh4696/open-3d-skills/) |
-| [Nyxera0x/cutaway](https://github.com/Nyxera0x/cutaway) | 572 | Claude Code skill：将图片变成会自行拆解的3D对象，用three.js构建并校验，配合同步配乐以60fps拍摄。 | [SAFE](https://agentskillshub.top/skill/Nyxera0x/cutaway/) |
-| [op7418/guizang-game-skill](https://github.com/op7418/guizang-game-skill) | 554 | 歸藏 Game Skill：用于 Claude Code / Codex 构建浏览器 3D 动作游戏，附《雾锁山门》演示 | [SAFE](https://agentskillshub.top/skill/op7418/guizang-game-skill/) |
-| [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) | 520 | 将单行请求转为分步可视化讲解的 Agent Skill：包含经运行模型校验的图表、语音解说，并让读者预测与练习。 | [SAFE](https://agentskillshub.top/skill/Aaryan1524/Visualize/) |
-| [instruktlabs/kiln](https://github.com/instruktlabs/kiln) | 362 | 用 coding agent 构建和修改程序化 3D 资产，提供本地 MCP server、CLI、TypeScript engine、渲染审阅、可编辑源文件… | [SAFE](https://agentskillshub.top/skill/instruktlabs/kiln/) |
-| [StarKnightt/world-taste](https://github.com/StarKnightt/world-taste) | 236 | 让你的编程 agent 具备 3D 世界的审美，为 Three.js 构建提供美术指导、真实参考和浏览器检查。 | [SAFE](https://agentskillshub.top/skill/StarKnightt/world-taste/) |
-| [codepawl/viz3d](https://github.com/codepawl/viz3d) | 209 | 将任意主题转为 3D 影片或应用的 AI agent skill | [SAFE](https://agentskillshub.top/skill/codepawl/viz3d/) |
-| [DmitriyGolub/threejs-devtools-mcp](https://github.com/DmitriyGolub/threejs-devtools-mcp) | 144 | Three.js MCP 服务器：通过任意 agent 实时检查和编辑场景、材质、着色器与灯光 | [SAFE](https://agentskillshub.top/skill/DmitriyGolub/threejs-devtools-mcp/) |
+| [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) | 1.1k | 将单行请求转为分步可视化讲解的 Agent Skill：包含经运行模型校验的图表、语音解说，并让读者预测与练习。 | [SAFE](https://agentskillshub.top/skill/Aaryan1524/Visualize/) |
+| [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 888 | Inkworks：用于工程图纸风格交互式 3D 原理解析页面的 agent skill。 | [SAFE](https://agentskillshub.top/skill/Moh4696/inkworks-skill/) |
+| [lhlGitHub/threejs-architecture-effects](https://github.com/lhlGitHub/threejs-architecture-effects) | 822 | 使用 Three.js 构建可交互、自组装 3D 建筑的 Agent Skill | [SAFE](https://agentskillshub.top/skill/lhlGitHub/threejs-architecture-effects/) |
+| [sloemo01/diorama](https://github.com/sloemo01/diorama) | 808 | 立体场景 Playbook 与 Three.js 套件：像素画、描边卡通或像素+描边；外观与模型双入口；自由环绕、调色板吸附、墨线；玩具角色动画；逐实体帧级质… | [SAFE](https://agentskillshub.top/skill/sloemo01/diorama/) |
+| [AirsupHQ/machine-skill](https://github.com/AirsupHQ/machine-skill) | 798 | 一行描述任意机器，Claude 生成单文件 HTML 写实物理交互模拟及发布用视频。开源 Claude Code skill。 | [SAFE](https://agentskillshub.top/skill/AirsupHQ/machine-skill/) |
+| [HRuiCcc/RuiC-card-skill](https://github.com/HRuiCcc/RuiC-card-skill) | 723 | 通用 Agent Skill：一句话生成交互式 3D 全息闪卡网页，支持层次视差，附可编辑 Blender 工程 | [SAFE](https://agentskillshub.top/skill/HRuiCcc/RuiC-card-skill/) |
+| [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) | 679 | 8个3D/动画网站agent skill，适用于Claude Code、Codex、Cursor、Gemini CLI。 | [SAFE](https://agentskillshub.top/skill/Moh4696/open-3d-skills/) |
+| [Nyxera0x/cutaway](https://github.com/Nyxera0x/cutaway) | 596 | Claude Code skill：将图片变成会自行拆解的3D对象，用three.js构建并校验，配合同步配乐以60fps拍摄。 | [SAFE](https://agentskillshub.top/skill/Nyxera0x/cutaway/) |
+| [op7418/guizang-game-skill](https://github.com/op7418/guizang-game-skill) | 558 | 歸藏 Game Skill：用于 Claude Code / Codex 构建浏览器 3D 动作游戏，附《雾锁山门》演示 | [SAFE](https://agentskillshub.top/skill/op7418/guizang-game-skill/) |
+| [instruktlabs/kiln](https://github.com/instruktlabs/kiln) | 364 | 用 coding agent 构建和修改程序化 3D 资产，提供本地 MCP server、CLI、TypeScript engine、渲染审阅、可编辑源文件… | [SAFE](https://agentskillshub.top/skill/instruktlabs/kiln/) |
+| [StarKnightt/world-taste](https://github.com/StarKnightt/world-taste) | 255 | 让你的编程 agent 具备 3D 世界的审美，为 Three.js 构建提供美术指导、真实参考和浏览器检查。 | [SAFE](https://agentskillshub.top/skill/StarKnightt/world-taste/) |
+| [codepawl/viz3d](https://github.com/codepawl/viz3d) | 208 | 将任意主题转为 3D 影片或应用的 AI agent skill | [SAFE](https://agentskillshub.top/skill/codepawl/viz3d/) |
+| [DmitriyGolub/threejs-devtools-mcp](https://github.com/DmitriyGolub/threejs-devtools-mcp) | 146 | Three.js MCP 服务器：通过任意 agent 实时检查和编辑场景、材质、着色器与灯光 | [SAFE](https://agentskillshub.top/skill/DmitriyGolub/threejs-devtools-mcp/) |
 | [mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills) | 128 | 使用 Mint MCP 构建 Three.js 应用和游戏的 agent 指南 | [SAFE](https://agentskillshub.top/skill/mintdotgg/mint-threejs-skills/) |
 | [JDhruv14/ascii-diorama](https://github.com/JDhruv14/ascii-diorama) | 121 | 用于使用 Three.js 渲染移轴 ASCII 微缩视频的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/JDhruv14/ascii-diorama/) |
-| [iart-ai/webgl-animation-skills](https://github.com/iart-ai/webgl-animation-skills) | 79 | Claude Code 的 3D 动效/WebGL skill：Three.js、GLSL 着色器、粒子系统、GPU 渲染排障和 AI 视频指导，涵盖核心 2… | [SAFE](https://agentskillshub.top/skill/iart-ai/webgl-animation-skills/) |
+| [iart-ai/webgl-animation-skills](https://github.com/iart-ai/webgl-animation-skills) | 80 | Claude Code 的 3D 动效/WebGL skill：Three.js、GLSL 着色器、粒子系统、GPU 渲染排障和 AI 视频指导，涵盖核心 2… | [SAFE](https://agentskillshub.top/skill/iart-ai/webgl-animation-skills/) |
 | [icejyzy0430/open-model-workbench](https://github.com/icejyzy0430/open-model-workbench) | 70 | Codex 3D 模型构图工作台 skill | [SAFE](https://agentskillshub.top/skill/icejyzy0430/open-model-workbench/) |
 | [chongdashu/threejs-capacitor-ios-game](https://github.com/chongdashu/threejs-capacitor-ios-game) | 62 | 使用 agent skills 编写的移动端点击冒险游戏 | [SAFE](https://agentskillshub.top/skill/chongdashu/threejs-capacitor-ios-game/) |
-| [tsogjavklann/awwwards-3d](https://github.com/tsogjavklann/awwwards-3d) | 42 | Awwwards 风格的滚动驱动 3D 网站 skill，适用于 Claude Code（Three.js r170 + GSAP + Lenis） | [SAFE](https://agentskillshub.top/skill/tsogjavklann/awwwards-3d/) |
-| [run58669-maker/lowpoly-photo-collage](https://github.com/run58669-maker/lowpoly-photo-collage) | 35 | Agent skill（Claude Code、Codex、Muse 等 agent）：实拍裁剪图贴图的 three.js 低多边形模型、旋转 GIF 和壁纸 | [SAFE](https://agentskillshub.top/skill/run58669-maker/lowpoly-photo-collage/) |
+| [tsogjavklann/awwwards-3d](https://github.com/tsogjavklann/awwwards-3d) | 43 | Awwwards 风格的滚动驱动 3D 网站 skill，适用于 Claude Code（Three.js r170 + GSAP + Lenis） | [SAFE](https://agentskillshub.top/skill/tsogjavklann/awwwards-3d/) |
+| [run58669-maker/lowpoly-photo-collage](https://github.com/run58669-maker/lowpoly-photo-collage) | 36 | Agent skill（Claude Code、Codex、Muse 等 agent）：实拍裁剪图贴图的 three.js 低多边形模型、旋转 GIF 和壁纸 | [SAFE](https://agentskillshub.top/skill/run58669-maker/lowpoly-photo-collage/) |
 | [Guten-Morgen1302/prismbox](https://github.com/Guten-Morgen1302/prismbox) | 18 | React Three Fiber 可视化编辑器，配合 Vite 在真实页面编辑并写入 .tsx diff，让 coding agent 操控 3D 场景。 | [SAFE](https://agentskillshub.top/skill/Guten-Morgen1302/prismbox/) |
 | [czlonkowski/blender-web-3d-skill](https://github.com/czlonkowski/blender-web-3d-skill) | 17 | Claude Code skill：用无头 Blender + Three.js 构建发布 3D 模型，管理脚本、GLB 导出、draw-call 优化与调试… | [SAFE](https://agentskillshub.top/skill/czlonkowski/blender-web-3d-skill/) |
 | [dennisonbertram/emulsion](https://github.com/dennisonbertram/emulsion) | 14 | 协作式AI电影分镜预演——带有 three.js 应用的 Claude Code skill。用 Claude 实时规划镜头，导出运动参考，生成影片。 | [SAFE](https://agentskillshub.top/skill/dennisonbertram/emulsion/) |
+| [wonseokjung/connect-ai-xr](https://github.com/wonseokjung/connect-ai-xr) | 12 | 通过单行指令为你的 agent 赋予构建 Meta Quest WebXR 应用的能力。 | [SAFE](https://agentskillshub.top/skill/wonseokjung/connect-ai-xr/) |
 | [CesiumGS/cesiumjs-ai-starter-app](https://github.com/CesiumGS/cesiumjs-ai-starter-app) | 11 | 使用 CesiumJS 和工具调用构建 LLM 驱动的 3D 地球应用入门模板。 | [SAFE](https://agentskillshub.top/skill/CesiumGS/cesiumjs-ai-starter-app/) |
 | [LumosLab-Innovation/3D-lab-skills](https://github.com/LumosLab-Innovation/3D-lab-skills) | 11 | 面向 AI coding agents 的交互式 3D，支持 Three.js、Blender MCP 及多平台一键 skill。 | [SAFE](https://agentskillshub.top/skill/LumosLab-Innovation/3D-lab-skills/) |
 | [duosheng/threejs-to-3d-model](https://github.com/duosheng/threejs-to-3d-model) | 11 | Agent skill：Three.js代码生成带骨骼动画3D模型，导出GLB/FBX用于Unity/Unreal/Godot/Cocos/Web | [SAFE](https://agentskillshub.top/skill/duosheng/threejs-to-3d-model/) |
-| [wonseokjung/connect-ai-xr](https://github.com/wonseokjung/connect-ai-xr) | 11 | 通过单行指令为你的 agent 赋予构建 Meta Quest WebXR 应用的能力。 | [SAFE](https://agentskillshub.top/skill/wonseokjung/connect-ai-xr/) |
 | [nirholas/3d-scene-mcp](https://github.com/nirholas/3d-scene-mcp) | 10 | 通过自然语言让 AI agent 构建和操控 3D 场景。 | [SAFE](https://agentskillshub.top/skill/nirholas/3d-scene-mcp/) |
 | [wolffe/three.js-skills](https://github.com/wolffe/three.js-skills) | 8 | Cursor、Claude Code、Codex 专用 Three.js skill，涵盖几何体、着色器、材质、粒子、流体等。 | [SAFE](https://agentskillshub.top/skill/wolffe/three.js-skills/) |
 | [dongliang1993/3d-card-master](https://github.com/dongliang1993/3d-card-master) | 6 | Claude Code/Codex 离线3D剪纸贺卡 skill（Three.js、冷压浮雕与烫金），PolyForm Noncommercial 1.0.0 | [SAFE](https://agentskillshub.top/skill/dongliang1993/3d-card-master/) |
@@ -418,10 +420,10 @@
 |---|---:|---|---|
 | [voyager-so/vork](https://github.com/voyager-so/vork) | 2.5k | 面向 AI agent 的 3D、VFX 和动态图形引擎，使用 Rust 基于 Vulkan 和 Metal 编写，可在 GPU 上快速渲染。 | [SAFE](https://agentskillshub.top/skill/voyager-so/vork/) |
 | [nirholas/three.ws](https://github.com/nirholas/three.ws) | 289 | 为 AI agent 提供 3D 身体：文本或照片生成带绑定的 GLB avatar，配备 LLM、Solana wallet 和单标签嵌入。无密钥 MCP… | [SAFE](https://agentskillshub.top/skill/nirholas/three.ws/) |
-| [rtmandreyev/construct](https://github.com/rtmandreyev/construct) | 189 | 描述一个物体，获得全息图、3D模型及其部件：由任意AI agent构建。 | [SAFE](https://agentskillshub.top/skill/rtmandreyev/construct/) |
+| [rtmandreyev/construct](https://github.com/rtmandreyev/construct) | 190 | 描述一个物体，获得全息图、3D模型及其部件：由任意AI agent构建。 | [SAFE](https://agentskillshub.top/skill/rtmandreyev/construct/) |
 | [sato942/game-asset-mcp](https://github.com/sato942/game-asset-mcp) | 168 | 使用 Hugging Face AI 模型通过文本创建 2D/3D 游戏素材的 MCP 服务器。 | [SAFE](https://agentskillshub.top/skill/sato942/game-asset-mcp/) |
 | [thrixel/build-world](https://github.com/thrixel/build-world) | 118 | 使用 Thrixel 的高质量资产和任意 AI agent 构建交互式 3D 世界。 | [SAFE](https://agentskillshub.top/skill/thrixel/build-world/) |
-| [felixbfx/MuleCreate](https://github.com/felixbfx/MuleCreate) | 101 | 用线条在3D空间绘图，并交给AI在Houdini或Blender中构建。Alpha版。 | [SAFE](https://agentskillshub.top/skill/felixbfx/MuleCreate/) |
+| [felixbfx/MuleCreate](https://github.com/felixbfx/MuleCreate) | 104 | 用线条在3D空间绘图，并交给AI在Houdini或Blender中构建。Alpha版。 | [SAFE](https://agentskillshub.top/skill/felixbfx/MuleCreate/) |
 | [meshy-dev/meshy-mcp-server](https://github.com/meshy-dev/meshy-mcp-server) | 100 | Meshy AI 3D 生成平台的 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/meshy-dev/meshy-mcp-server/) |
 | [zorrobyte/asset-studio](https://github.com/zorrobyte/asset-studio) | 72 | 本地文本转3D游戏资产流水线，支持 agent 调用：Qwen-Image-2512 → Pixal3D（TRELLIS.2）→ Blender/meshop… | [SAFE](https://agentskillshub.top/skill/zorrobyte/asset-studio/) |
 | [matthieuhuguet/substance-designer-mcp](https://github.com/matthieuhuguet/substance-designer-mcp) | 70 | Adobe Substance 3D Designer 的 MCP（Model Context Protocol）集成，可从 Claude、Cursor 或任… | [SAFE](https://agentskillshub.top/skill/matthieuhuguet/substance-designer-mcp/) |
@@ -445,4 +447,4 @@
 
 ---
 
-机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-05。
+机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-06。
