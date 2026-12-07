@@ -739,16 +739,6 @@
   "file": "nirholas__three.ws.jpg",
   "still": "nirholas__three.ws.jpg"
  },
- "okimesem1983/blender-ai-mcp-addon": {
-  "repo": "okimesem1983/blender-ai-mcp-addon",
-  "url": "https://raw.githubusercontent.com/okimesem1983/blender-ai-mcp-addon/HEAD/docs/images/studio.png",
-  "alt": "AI chat workspace with a live Blender scene preview",
-  "score": 1.8,
-  "type": "image/png",
-  "bytes": 136874,
-  "file": "okimesem1983__blender-ai-mcp-addon.jpg",
-  "still": "okimesem1983__blender-ai-mcp-addon.jpg"
- },
  "pascalorg/editor": {
   "repo": "pascalorg/editor",
   "url": "https://raw.githubusercontent.com/pascalorg/editor/HEAD/docs/media/next-demo/cutview.gif",

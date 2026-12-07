@@ -72,7 +72,6 @@ authors and stay under the license of the project they come from. To have one re
 | `mromidev__claude-blender-skills.jpg` | [mromidev/claude-blender-skills](https://github.com/mromidev/claude-blender-skills) | MIT | [source](https://raw.githubusercontent.com/mromidev/claude-blender-skills/HEAD/docs/img/thumbnail.jpg) |
 | `nirholas__three.ws.jpg` | [nirholas/three.ws](https://github.com/nirholas/three.ws) | Apache-2.0 | [source](https://raw.githubusercontent.com/nirholas/three.ws/HEAD/public/screenshots/landing.png) |
 | `Nyxera0x__cutaway.gif` | [Nyxera0x/cutaway](https://github.com/Nyxera0x/cutaway) | MIT | [source](https://raw.githubusercontent.com/Nyxera0x/cutaway/HEAD/docs/tarantula.gif) |
-| `okimesem1983__blender-ai-mcp-addon.jpg` | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | MIT | [source](https://raw.githubusercontent.com/okimesem1983/blender-ai-mcp-addon/HEAD/docs/images/studio.png) |
 | `pascalorg__editor.gif` | [pascalorg/editor](https://github.com/pascalorg/editor) | MIT | [source](https://raw.githubusercontent.com/pascalorg/editor/HEAD/docs/media/next-demo/cutview.gif) |
 | `PatrykIti__blender-ai-mcp.jpg` | [PatrykIti/blender-ai-mcp](https://github.com/PatrykIti/blender-ai-mcp) | Apache-2.0 | [source](https://img.youtube.com/vi/BaJj8gAtttw/hqdefault.jpg) |
 | `quazaai__UnityMCPIntegration.jpg` | [quazaai/UnityMCPIntegration](https://github.com/quazaai/UnityMCPIntegration) | MIT | [source](https://raw.githubusercontent.com/quazaai/UnityMCPIntegration/HEAD/mcpInspector.png) |
