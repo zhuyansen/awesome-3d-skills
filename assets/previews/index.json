@@ -299,6 +299,16 @@
   "file": "Nyxera0x__cutaway.gif",
   "still": "Nyxera0x__cutaway.jpg"
  },
+ "OuterSpacee/claykit": {
+  "repo": "OuterSpacee/claykit",
+  "url": "https://raw.githubusercontent.com/OuterSpacee/claykit/HEAD/docs/images/bracket.png",
+  "alt": "Wall bracket with fillets, chamfers and holes",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 18150,
+  "file": "OuterSpacee__claykit.jpg",
+  "still": "OuterSpacee__claykit.jpg"
+ },
  "PatrykIti/blender-ai-mcp": {
   "repo": "PatrykIti/blender-ai-mcp",
   "url": "https://img.youtube.com/vi/BaJj8gAtttw/hqdefault.jpg",
@@ -669,6 +679,16 @@
   "file": "kanaworksai-hue__effekseer-vfx-skill.jpg",
   "still": "kanaworksai-hue__effekseer-vfx-skill.jpg"
  },
+ "kaomei/explainer-video": {
+  "repo": "kaomei/explainer-video",
+  "url": "https://kaomei.github.io/explainer-video/cards/macbook-3d-showcase.webp",
+  "alt": "Titanium Laptop Reveal",
+  "score": 1.4,
+  "type": "image/webp",
+  "bytes": 268336,
+  "file": "kaomei__explainer-video.jpg",
+  "still": "kaomei__explainer-video.jpg"
+ },
  "leandrodaf/3d-new-era-ai": {
   "repo": "leandrodaf/3d-new-era-ai",
   "url": "https://raw.githubusercontent.com/leandrodaf/3d-new-era-ai/HEAD/docs/images/showcase/13-rendered-plan.jpg",
@@ -698,6 +718,16 @@
   "bytes": 1012817,
   "file": "liyingsong99__AIBridge.jpg",
   "still": "liyingsong99__AIBridge.jpg"
+ },
+ "lurkar/just-add-z": {
+  "repo": "lurkar/just-add-z",
+  "url": "https://raw.githubusercontent.com/lurkar/just-add-z/HEAD/docs/screen-inspect.jpg",
+  "alt": "Cubi with its wireframe, its UV layout on the texture, and its numbers",
+  "score": 1.65,
+  "type": "image/jpeg",
+  "bytes": 401459,
+  "file": "lurkar__just-add-z.jpg",
+  "still": "lurkar__just-add-z.jpg"
  },
  "manfye/blender-film-making": {
   "repo": "manfye/blender-film-making",
