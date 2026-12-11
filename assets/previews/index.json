@@ -459,6 +459,16 @@
   "file": "codepawl__viz3d.jpg",
   "still": "codepawl__viz3d.jpg"
  },
+ "craftlab-ai/forma-skill": {
+  "repo": "craftlab-ai/forma-skill",
+  "url": "https://raw.githubusercontent.com/craftlab-ai/forma-skill/HEAD/assets/vase.png",
+  "alt": "vase",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 172694,
+  "file": "craftlab-ai__forma-skill.jpg",
+  "still": "craftlab-ai__forma-skill.jpg"
+ },
  "cth9191/blender-to-web": {
   "repo": "cth9191/blender-to-web",
   "url": "https://raw.githubusercontent.com/cth9191/blender-to-web/HEAD/docs/img/hero.gif",

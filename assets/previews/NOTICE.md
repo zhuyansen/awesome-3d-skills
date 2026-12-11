@@ -22,6 +22,7 @@ authors and stay under the license of the project they come from. To have one re
 | `codepawl__viz3d.jpg` | [codepawl/viz3d](https://github.com/codepawl/viz3d) | MIT | [source](https://raw.githubusercontent.com/codepawl/viz3d/HEAD/docs/images/self-review.jpg) |
 | `CoderGamester__mcp-unity.jpg` | [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity) | MIT | [source](https://raw.githubusercontent.com/CoderGamester/mcp-unity/HEAD/docs/node.jpg) |
 | `CoplayDev__unity-mcp.gif` | [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) | MIT | [source](https://raw.githubusercontent.com/CoplayDev/unity-mcp/HEAD/docs/images/building_scene.gif) |
+| `craftlab-ai__forma-skill.jpg` | [craftlab-ai/forma-skill](https://github.com/craftlab-ai/forma-skill) | MIT | [source](https://raw.githubusercontent.com/craftlab-ai/forma-skill/HEAD/assets/vase.png) |
 | `cth9191__blender-to-web.gif` | [cth9191/blender-to-web](https://github.com/cth9191/blender-to-web) | MIT | [source](https://raw.githubusercontent.com/cth9191/blender-to-web/HEAD/docs/img/hero.gif) |
 | `czlonkowski__blender-web-3d-skill.jpg` | [czlonkowski/blender-web-3d-skill](https://github.com/czlonkowski/blender-web-3d-skill) | MIT | [source](https://raw.githubusercontent.com/czlonkowski/blender-web-3d-skill/HEAD/docs/demo-cycles.jpg) |
 | `DataArche__SSWorld.jpg` | [DataArche/SSWorld](https://github.com/DataArche/SSWorld) | Apache-2.0 | [source](https://raw.githubusercontent.com/DataArche/SSWorld/HEAD/examples/LumenGallery1018/preview.png) |
