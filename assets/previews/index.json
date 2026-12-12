@@ -259,6 +259,16 @@
   "file": "IvanMurzak__Unity-MCP.gif",
   "still": "IvanMurzak__Unity-MCP.jpg"
  },
+ "JasmyLab-JANCTION/janction-render": {
+  "repo": "JasmyLab-JANCTION/janction-render",
+  "url": "https://raw.githubusercontent.com/JasmyLab-JANCTION/janction-render/main/examples/one-command/turntable.gif",
+  "alt": "a 360-degree turntable of a bottle, rendered with one command",
+  "score": 2.8,
+  "type": "image/gif",
+  "bytes": 275724,
+  "file": "JasmyLab-JANCTION__janction-render.gif",
+  "still": "JasmyLab-JANCTION__janction-render.jpg"
+ },
  "LiShengYang-yiyi/YIUI-UnityMCP": {
   "repo": "LiShengYang-yiyi/YIUI-UnityMCP",
   "url": "https://raw.githubusercontent.com/LiShengYang-yiyi/YIUI-UnityMCP/HEAD/Image/YIUIMCP-Window.png",
@@ -308,6 +318,16 @@
   "bytes": 18150,
   "file": "OuterSpacee__claykit.jpg",
   "still": "OuterSpacee__claykit.jpg"
+ },
+ "PHUMWIWAT/3d-inflate": {
+  "repo": "PHUMWIWAT/3d-inflate",
+  "url": "https://raw.githubusercontent.com/PHUMWIWAT/3d-inflate/HEAD/examples/glow_mushroom_log/preview/mushroom_boop.gif",
+  "alt": "Glowing mushroom log: soft squash and stretch",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 658251,
+  "file": "PHUMWIWAT__3d-inflate.gif",
+  "still": "PHUMWIWAT__3d-inflate.jpg"
  },
  "PatrykIti/blender-ai-mcp": {
   "repo": "PatrykIti/blender-ai-mcp",
