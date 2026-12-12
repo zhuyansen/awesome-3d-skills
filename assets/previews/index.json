@@ -719,6 +719,16 @@
   "file": "lhlGitHub__threejs-architecture-effects.gif",
   "still": "lhlGitHub__threejs-architecture-effects.jpg"
  },
+ "liebridunin1973/meshmuse": {
+  "repo": "liebridunin1973/meshmuse",
+  "url": "https://raw.githubusercontent.com/liebridunin1973/meshmuse/HEAD/docs/01-chat-in-viewport.png",
+  "alt": "Muse tab with a conversation next to a rendered desk scene",
+  "score": 1.6,
+  "type": "image/png",
+  "bytes": 838367,
+  "file": "liebridunin1973__meshmuse.jpg",
+  "still": "liebridunin1973__meshmuse.jpg"
+ },
  "liyingsong99/AIBridge": {
   "repo": "liyingsong99/AIBridge",
   "url": "https://raw.githubusercontent.com/liyingsong99/AIBridge/HEAD/Images/aibridge-banner.png",
@@ -748,6 +758,16 @@
   "bytes": 1658389,
   "file": "manfye__blender-film-making.gif",
   "still": "manfye__blender-film-making.jpg"
+ },
+ "michaelheina/threejs-cinematic-skill-for-agents": {
+  "repo": "michaelheina/threejs-cinematic-skill-for-agents",
+  "url": "https://raw.githubusercontent.com/michaelheina/threejs-cinematic-skill-for-agents/HEAD/docs/images/last-harbor-reference-vs-frame.jpg",
+  "alt": "Reference image and the real-time frame",
+  "score": 1.9,
+  "type": "image/jpeg",
+  "bytes": 262763,
+  "file": "michaelheina__threejs-cinematic-skill-for-agents.jpg",
+  "still": "michaelheina__threejs-cinematic-skill-for-agents.jpg"
  },
  "mintdotgg/mint-threejs-skills": {
   "repo": "mintdotgg/mint-threejs-skills",
