@@ -579,6 +579,16 @@
   "file": "elithril__blender-kiln.jpg",
   "still": "elithril__blender-kiln.jpg"
  },
+ "fournarin/claymation": {
+  "repo": "fournarin/claymation",
+  "url": "https://raw.githubusercontent.com/fournarin/claymation/HEAD/gallery/reel.webp",
+  "alt": "A showreel of five clay scenes from the repo, each captioned with the one-line r",
+  "score": 1.7,
+  "type": "image/webp",
+  "bytes": 4039264,
+  "file": "fournarin__claymation.jpg",
+  "still": "fournarin__claymation.jpg"
+ },
  "hi-godot/godot-ai": {
   "repo": "hi-godot/godot-ai",
   "url": "https://raw.githubusercontent.com/hi-godot/godot-ai/HEAD/docs/images/huddemo.gif",
