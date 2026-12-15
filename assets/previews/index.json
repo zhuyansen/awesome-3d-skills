@@ -369,6 +369,16 @@
   "file": "Show2Instruct__ifc-bonsai-mcp.jpg",
   "still": "Show2Instruct__ifc-bonsai-mcp.jpg"
  },
+ "Somiona/OpenVibeModel": {
+  "repo": "Somiona/OpenVibeModel",
+  "url": "https://raw.githubusercontent.com/Somiona/OpenVibeModel/HEAD/examples/snow/input/concept.webp",
+  "alt": "白虎角色设定表",
+  "score": -0.2,
+  "type": "image/webp",
+  "bytes": 310888,
+  "file": "Somiona__OpenVibeModel.jpg",
+  "still": "Somiona__OpenVibeModel.jpg"
+ },
  "SpatiaOS/Procedura": {
   "repo": "SpatiaOS/Procedura",
   "url": "https://raw.githubusercontent.com/SpatiaOS/Procedura/HEAD/assets/wordmark.png",
@@ -718,16 +728,6 @@
   "bytes": 82651,
   "file": "kanaworksai-hue__effekseer-vfx-skill.jpg",
   "still": "kanaworksai-hue__effekseer-vfx-skill.jpg"
- },
- "kaomei/explainer-video": {
-  "repo": "kaomei/explainer-video",
-  "url": "https://kaomei.github.io/explainer-video/cards/macbook-3d-showcase.webp",
-  "alt": "Titanium Laptop Reveal",
-  "score": 1.4,
-  "type": "image/webp",
-  "bytes": 268336,
-  "file": "kaomei__explainer-video.jpg",
-  "still": "kaomei__explainer-video.jpg"
  },
  "leandrodaf/3d-new-era-ai": {
   "repo": "leandrodaf/3d-new-era-ai",
