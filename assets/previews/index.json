@@ -559,6 +559,16 @@
   "file": "dennisonbertram__emulsion.jpg",
   "still": "dennisonbertram__emulsion.jpg"
  },
+ "doorlessai/explainer-video": {
+  "repo": "doorlessai/explainer-video",
+  "url": "https://doorlessai.github.io/explainer-video/cards/fern-3d-crime-room.webp",
+  "alt": "3D Isometric Crime Scene",
+  "score": 1.45,
+  "type": "image/webp",
+  "bytes": 740318,
+  "file": "doorlessai__explainer-video.jpg",
+  "still": "doorlessai__explainer-video.jpg"
+ },
  "droppedoutofcontext/claude-3d-character-skill": {
   "repo": "droppedoutofcontext/claude-3d-character-skill",
   "url": "https://raw.githubusercontent.com/droppedoutofcontext/claude-3d-character-skill/HEAD/docs/demo.gif",
@@ -748,16 +758,6 @@
   "bytes": 1976495,
   "file": "lhlGitHub__threejs-architecture-effects.gif",
   "still": "lhlGitHub__threejs-architecture-effects.jpg"
- },
- "liebridunin1973/meshmuse": {
-  "repo": "liebridunin1973/meshmuse",
-  "url": "https://raw.githubusercontent.com/liebridunin1973/meshmuse/HEAD/docs/01-chat-in-viewport.png",
-  "alt": "Muse tab with a conversation next to a rendered desk scene",
-  "score": 1.6,
-  "type": "image/png",
-  "bytes": 838367,
-  "file": "liebridunin1973__meshmuse.jpg",
-  "still": "liebridunin1973__meshmuse.jpg"
  },
  "liyingsong99/AIBridge": {
   "repo": "liyingsong99/AIBridge",
