@@ -49,6 +49,16 @@
   "file": "CesiumGS__cesiumjs-ai-starter-app.gif",
   "still": "CesiumGS__cesiumjs-ai-starter-app.jpg"
  },
+ "CharlieDreemur/Anyone3D": {
+  "repo": "CharlieDreemur/Anyone3D",
+  "url": "https://raw.githubusercontent.com/CharlieDreemur/Anyone3D/HEAD/media/sam-v2-views.png",
+  "alt": "Sam V2 from the front, at 33° and in profile. Click to download the Blender 4.5 ",
+  "score": 1.95,
+  "type": "image/png",
+  "bytes": 1781077,
+  "file": "CharlieDreemur__Anyone3D.jpg",
+  "still": "CharlieDreemur__Anyone3D.jpg"
+ },
  "CheshireJCat/blender": {
   "repo": "CheshireJCat/blender",
   "url": "https://raw.githubusercontent.com/CheshireJCat/blender/HEAD/assets/dsh-blender-lamp-preview.png",
