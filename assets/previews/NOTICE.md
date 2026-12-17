@@ -99,6 +99,7 @@ authors and stay under the license of the project they come from. To have one re
 | `Students-of-Local__smoothstone.jpg` | [Students-of-Local/smoothstone](https://github.com/Students-of-Local/smoothstone) | MIT | [source](https://raw.githubusercontent.com/Students-of-Local/smoothstone/HEAD/docs/gallery.jpg) |
 | `TheArcForge__UniClaude.gif` | [TheArcForge/UniClaude](https://github.com/TheArcForge/UniClaude) | MIT | [source](https://raw.githubusercontent.com/TheArcForge/UniClaude/HEAD/Documentation/UniClaudeGIF.gif) |
 | `TheMarco__godot-game-skills.jpg` | [TheMarco/godot-game-skills](https://github.com/TheMarco/godot-game-skills) | MIT | [source](https://i.ytimg.com/vi/plEL_W2lK_w/maxresdefault.jpg) |
+| `TiElixir__blender-anything.jpg` | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | MIT | [source](https://raw.githubusercontent.com/TiElixir/blender-anything/HEAD/docs/assets/examples.jpg) |
 | `tomyud1__godot-mcp.jpg` | [tomyud1/godot-mcp](https://github.com/tomyud1/godot-mcp) | MIT | [source](https://github.com/user-attachments/assets/a9faf163-8b8b-43da-93ec-c7a651e8ac60) |
 | `tsogjavklann__awwwards-3d.jpg` | [tsogjavklann/awwwards-3d](https://github.com/tsogjavklann/awwwards-3d) | MIT | [source](https://raw.githubusercontent.com/tsogjavklann/awwwards-3d/HEAD/docs/screenshots/minimal-hero.png) |
 | `tugcantopaloglu__godot-mcp.jpg` | [tugcantopaloglu/godot-mcp](https://github.com/tugcantopaloglu/godot-mcp) | MIT | [source](https://github.com/user-attachments/assets/ed7ac605-8fb5-4a5f-adf8-4b6912cbc18c) |

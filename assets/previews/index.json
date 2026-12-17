@@ -429,6 +429,16 @@
   "file": "TheMarco__godot-game-skills.jpg",
   "still": "TheMarco__godot-game-skills.jpg"
  },
+ "TiElixir/blender-anything": {
+  "repo": "TiElixir/blender-anything",
+  "url": "https://raw.githubusercontent.com/TiElixir/blender-anything/HEAD/docs/assets/examples.jpg",
+  "alt": "Six pairs of pictures, each with the original film frame on the left and the reb",
+  "score": 1.65,
+  "type": "image/jpeg",
+  "bytes": 159767,
+  "file": "TiElixir__blender-anything.jpg",
+  "still": "TiElixir__blender-anything.jpg"
+ },
  "achimala/dream-loop": {
   "repo": "achimala/dream-loop",
   "url": "https://raw.githubusercontent.com/achimala/dream-loop/HEAD/assets/vesper-preview.gif",
