@@ -449,6 +449,16 @@
   "file": "achimala__dream-loop.gif",
   "still": "achimala__dream-loop.jpg"
  },
+ "ahmettasdemirusa/threejs-product-skills": {
+  "repo": "ahmettasdemirusa/threejs-product-skills",
+  "url": "https://raw.githubusercontent.com/ahmettasdemirusa/threejs-product-skills/HEAD/docs/demos.png",
+  "alt": "The product viewer, configurator and 360° spin templates",
+  "score": 1.7,
+  "type": "image/png",
+  "bytes": 110538,
+  "file": "ahmettasdemirusa__threejs-product-skills.jpg",
+  "still": "ahmettasdemirusa__threejs-product-skills.jpg"
+ },
  "apekshik/anyscene": {
   "repo": "apekshik/anyscene",
   "url": "https://raw.githubusercontent.com/apekshik/anyscene/HEAD/docs/media/strip.jpg",
