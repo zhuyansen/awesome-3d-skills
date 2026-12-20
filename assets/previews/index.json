@@ -39,6 +39,16 @@
   "file": "BetaVersionHQ__beta-version-toon-studio.jpg",
   "still": "BetaVersionHQ__beta-version-toon-studio.jpg"
  },
+ "Bndrwe/bob": {
+  "repo": "Bndrwe/bob",
+  "url": "https://raw.githubusercontent.com/Bndrwe/bob/HEAD/bench/results/figures/summary.png",
+  "alt": "Bob against Sculta and Blender",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 194360,
+  "file": "Bndrwe__bob.jpg",
+  "still": "Bndrwe__bob.jpg"
+ },
  "CesiumGS/cesiumjs-ai-starter-app": {
   "repo": "CesiumGS/cesiumjs-ai-starter-app",
   "url": "https://raw.githubusercontent.com/CesiumGS/cesiumjs-ai-starter-app/HEAD/docs/assets/codegen-new-york.gif",
@@ -358,6 +368,16 @@
   "bytes": 114467,
   "file": "Rain-dust__paper-vinyl.jpg",
   "still": "Rain-dust__paper-vinyl.jpg"
+ },
+ "SaiSubhashYeniganti/got-intro-for-your-city": {
+  "repo": "SaiSubhashYeniganti/got-intro-for-your-city",
+  "url": "https://raw.githubusercontent.com/SaiSubhashYeniganti/got-intro-for-your-city/HEAD/examples/hyderabad/cover.webp",
+  "alt": "Charminar in the Hyderabad film",
+  "score": -0.5,
+  "type": "image/webp",
+  "bytes": 519048,
+  "file": "SaiSubhashYeniganti__got-intro-for-your-city.jpg",
+  "still": "SaiSubhashYeniganti__got-intro-for-your-city.jpg"
  },
  "SamedVossberg/3d-brain-animations": {
   "repo": "SamedVossberg/3d-brain-animations",
