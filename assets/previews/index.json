@@ -649,6 +649,16 @@
   "file": "elithril__blender-kiln.jpg",
   "still": "elithril__blender-kiln.jpg"
  },
+ "fahniazz/shorts-studio-skills": {
+  "repo": "fahniazz/shorts-studio-skills",
+  "url": "https://raw.githubusercontent.com/fahniazz/shorts-studio-skills/HEAD/docs/demo/cut-the-rope.gif",
+  "alt": "Cut the Rope",
+  "score": 2.85,
+  "type": "image/gif",
+  "bytes": 2401649,
+  "file": "fahniazz__shorts-studio-skills.jpg",
+  "still": "fahniazz__shorts-studio-skills.jpg"
+ },
  "fournarin/claymation": {
   "repo": "fournarin/claymation",
   "url": "https://raw.githubusercontent.com/fournarin/claymation/HEAD/gallery/reel.webp",
