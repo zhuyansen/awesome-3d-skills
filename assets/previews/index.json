@@ -819,6 +819,16 @@
   "file": "lhlGitHub__threejs-architecture-effects.gif",
   "still": "lhlGitHub__threejs-architecture-effects.jpg"
  },
+ "lighfu/unity-agent": {
+  "repo": "lighfu/unity-agent",
+  "url": "https://raw.githubusercontent.com/lighfu/unity-agent/HEAD/docs/assets/unityagent-light.png",
+  "alt": "UnityAgent",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 83921,
+  "file": "lighfu__unity-agent.jpg",
+  "still": "lighfu__unity-agent.jpg"
+ },
  "liyingsong99/AIBridge": {
   "repo": "liyingsong99/AIBridge",
   "url": "https://raw.githubusercontent.com/liyingsong99/AIBridge/HEAD/Images/aibridge-banner.png",
