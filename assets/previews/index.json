@@ -499,16 +499,6 @@
   "file": "arjun988__blender-skills.jpg",
   "still": "arjun988__blender-skills.jpg"
  },
- "armpro24-blip/cad-cae-copilot": {
-  "repo": "armpro24-blip/cad-cae-copilot",
-  "url": "https://raw.githubusercontent.com/armpro24-blip/cad-cae-copilot/HEAD/docs/assets/images/example1.webp",
-  "alt": "aieng generating and verifying a fully specified machined bearing support bracke",
-  "score": 1.65,
-  "type": "image/webp",
-  "bytes": 79678,
-  "file": "armpro24-blip__cad-cae-copilot.jpg",
-  "still": "armpro24-blip__cad-cae-copilot.jpg"
- },
  "codepawl/creator-generalist": {
   "repo": "codepawl/creator-generalist",
   "url": "https://raw.githubusercontent.com/codepawl/creator-generalist/HEAD/assets/mill.gif",
