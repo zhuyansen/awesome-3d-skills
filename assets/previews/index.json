@@ -479,6 +479,16 @@
   "file": "ahmettasdemirusa__threejs-product-skills.jpg",
   "still": "ahmettasdemirusa__threejs-product-skills.jpg"
  },
+ "aimrdy/dotta-experiments": {
+  "repo": "aimrdy/dotta-experiments",
+  "url": "https://raw.githubusercontent.com/aimrdy/dotta-experiments/media/katana.webp",
+  "alt": "A pixel art katana turning, petals flying off it",
+  "score": 0.0,
+  "type": "image/webp",
+  "bytes": 1242312,
+  "file": "aimrdy__dotta-experiments.jpg",
+  "still": "aimrdy__dotta-experiments.jpg"
+ },
  "apekshik/anyscene": {
   "repo": "apekshik/anyscene",
   "url": "https://raw.githubusercontent.com/apekshik/anyscene/HEAD/docs/media/strip.jpg",
@@ -778,6 +788,16 @@
   "bytes": 219137,
   "file": "k-telux__OpticalModeler.jpg",
   "still": "k-telux__OpticalModeler.jpg"
+ },
+ "kajisho5/blender-skill": {
+  "repo": "kajisho5/blender-skill",
+  "url": "https://raw.githubusercontent.com/kajisho5/blender-skill/HEAD/docs/demo/thumbnail.png",
+  "alt": "render.py thumbnail",
+  "score": 1.9,
+  "type": "image/png",
+  "bytes": 156987,
+  "file": "kajisho5__blender-skill.jpg",
+  "still": "kajisho5__blender-skill.jpg"
  },
  "kanaworksai-hue/effekseer-vfx-skill": {
   "repo": "kanaworksai-hue/effekseer-vfx-skill",
