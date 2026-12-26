@@ -399,6 +399,16 @@
   "file": "Show2Instruct__ifc-bonsai-mcp.jpg",
   "still": "Show2Instruct__ifc-bonsai-mcp.jpg"
  },
+ "SnapHead3D/SnapHead": {
+  "repo": "SnapHead3D/SnapHead",
+  "url": "https://raw.githubusercontent.com/SnapHead3D/SnapHead/HEAD/docs/assets/agent.jpg",
+  "alt": "Illustration of an agent chat that turns a portrait into a 3D head, shows front ",
+  "score": -0.4,
+  "type": "image/jpeg",
+  "bytes": 164189,
+  "file": "SnapHead3D__SnapHead.jpg",
+  "still": "SnapHead3D__SnapHead.jpg"
+ },
  "Somiona/OpenVibeModel": {
   "repo": "Somiona/OpenVibeModel",
   "url": "https://raw.githubusercontent.com/Somiona/OpenVibeModel/HEAD/examples/snow/input/concept.webp",

@@ -101,6 +101,7 @@ authors and stay under the license of the project they come from. To have one re
 | `seehiong__blender-mcp-bridge.jpg` | [seehiong/blender-mcp-bridge](https://github.com/seehiong/blender-mcp-bridge) | MIT | [source](https://raw.githubusercontent.com/seehiong/blender-mcp-bridge/HEAD/docs/images/blender-mcp-for-n8n.png) |
 | `Show2Instruct__ifc-bonsai-mcp.jpg` | [Show2Instruct/ifc-bonsai-mcp](https://github.com/Show2Instruct/ifc-bonsai-mcp) | MIT | [source](https://raw.githubusercontent.com/Show2Instruct/ifc-bonsai-mcp/HEAD/figs/workflow.png) |
 | `sloemo01__diorama.gif` | [sloemo01/diorama](https://github.com/sloemo01/diorama) | MIT | [source](https://raw.githubusercontent.com/sloemo01/diorama/HEAD/media/pikachu-vs-charizard.gif) |
+| `SnapHead3D__SnapHead.jpg` | [SnapHead3D/SnapHead](https://github.com/SnapHead3D/SnapHead) | Apache-2.0 | [source](https://raw.githubusercontent.com/SnapHead3D/SnapHead/HEAD/docs/assets/agent.jpg) |
 | `Somiona__OpenVibeModel.jpg` | [Somiona/OpenVibeModel](https://github.com/Somiona/OpenVibeModel) | MIT | [source](https://raw.githubusercontent.com/Somiona/OpenVibeModel/HEAD/examples/snow/input/concept.webp) |
 | `SpatiaOS__Procedura.jpg` | [SpatiaOS/Procedura](https://github.com/SpatiaOS/Procedura) | MIT | [source](https://raw.githubusercontent.com/SpatiaOS/Procedura/HEAD/assets/wordmark.png) |
 | `Students-of-Local__smoothstone.jpg` | [Students-of-Local/smoothstone](https://github.com/Students-of-Local/smoothstone) | MIT | [source](https://raw.githubusercontent.com/Students-of-Local/smoothstone/HEAD/docs/gallery.jpg) |
