@@ -229,6 +229,26 @@
   "file": "HaD0Yun__Doyunha-Gopeak.jpg",
   "still": "HaD0Yun__Doyunha-Gopeak.jpg"
  },
+ "Haoming9527/realistic": {
+  "repo": "Haoming9527/realistic",
+  "url": "https://raw.githubusercontent.com/Haoming9527/realistic/HEAD/web/media/without.png",
+  "alt": "Steam train beside a green carriage at sunrise",
+  "score": -0.05,
+  "type": "image/png",
+  "bytes": 2100649,
+  "file": "Haoming9527__realistic.jpg",
+  "still": "Haoming9527__realistic.jpg"
+ },
+ "Hash-7777/Opus-5.6_blender_motion_graphics_skill": {
+  "repo": "Hash-7777/Opus-5.6_blender_motion_graphics_skill",
+  "url": "https://raw.githubusercontent.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/HEAD/assets/hashcortx-5-film.webp",
+  "alt": "The HashCortx 5 release film, 3D motion graphics made in Blender with this skill",
+  "score": 2.0,
+  "type": "image/webp",
+  "bytes": 4021296,
+  "file": "Hash-7777__Opus-5.6_blender_motion_graphics_skill.jpg",
+  "still": "Hash-7777__Opus-5.6_blender_motion_graphics_skill.jpg"
+ },
  "HoldMyBeer-gg/blenderwright": {
   "repo": "HoldMyBeer-gg/blenderwright",
   "url": "https://raw.githubusercontent.com/HoldMyBeer-gg/blenderwright/main/shuttle-launch.gif",
@@ -788,6 +808,16 @@
   "bytes": 113497,
   "file": "jingcheng-chen__rhinomcp.jpg",
   "still": "jingcheng-chen__rhinomcp.jpg"
+ },
+ "jsellam/forgeron-mcp": {
+  "repo": "jsellam/forgeron-mcp",
+  "url": "https://raw.githubusercontent.com/jsellam/forgeron-mcp/HEAD/docs/images/bee.png",
+  "alt": "A low-poly armored bee with golden fittings and crystal wings, seen from four an",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 635978,
+  "file": "jsellam__forgeron-mcp.jpg",
+  "still": "jsellam__forgeron-mcp.jpg"
  },
  "k-telux/OpticalModeler": {
   "repo": "k-telux/OpticalModeler",
