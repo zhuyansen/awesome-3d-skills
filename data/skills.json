@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "source": "https://agentskillshub.top/best/3d-mcp/",
  "kinds": [
   {
@@ -55,7 +55,7 @@
   {
    "repo_full_name": "ahujasid/mcp-for-blender",
    "path": null,
-   "stars": 42138,
+   "stars": 42361,
    "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
    "kind": "blender",
    "security_grade": "safe",
@@ -65,7 +65,7 @@
   {
    "repo_full_name": "arjun988/blender-skills",
    "path": null,
-   "stars": 10074,
+   "stars": 10214,
    "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
    "kind": "blender",
    "security_grade": "safe",
@@ -75,7 +75,7 @@
   {
    "repo_full_name": "EL4CTEO/blender-skills",
    "path": null,
-   "stars": 7989,
+   "stars": 8181,
    "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
    "kind": "blender",
    "security_grade": "safe",
@@ -85,7 +85,7 @@
   {
    "repo_full_name": "TiElixir/blender-anything",
    "path": null,
-   "stars": 2683,
+   "stars": 2779,
    "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
    "kind": "blender",
    "security_grade": "safe",
@@ -95,7 +95,7 @@
   {
    "repo_full_name": "sixtysevenlf/dsh-blender-plugin",
    "path": null,
-   "stars": 2640,
+   "stars": 2648,
    "description": "DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用；dsh-TUI 选中 chip / @ 提及 / /blender，随包建模 skill，支持 WSL / Windows / macOS；已适配 MiniMax Code（stdio MCP + Skill）。",
    "kind": "blender",
    "security_grade": "safe",
@@ -105,7 +105,7 @@
   {
    "repo_full_name": "scenario-labs/blender-plugin",
    "path": null,
-   "stars": 2162,
+   "stars": 2182,
    "description": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
    "kind": "blender",
    "security_grade": "safe",
@@ -115,7 +115,7 @@
   {
    "repo_full_name": "EL4CTEO/rust-blender-mcp",
    "path": null,
-   "stars": 1806,
+   "stars": 1825,
    "description": "Blender MCP, in Rust. 20x faster tool calls.",
    "kind": "blender",
    "security_grade": "safe",
@@ -125,7 +125,7 @@
   {
    "repo_full_name": "huggingface/meshgen",
    "path": null,
-   "stars": 959,
+   "stars": 960,
    "description": "Use AI Agents directly in Blender.",
    "kind": "blender",
    "security_grade": "safe",
@@ -135,7 +135,7 @@
   {
    "repo_full_name": "Mixar-AI/mixar-app",
    "path": null,
-   "stars": 681,
+   "stars": 682,
    "description": "AI-powered 3D suite built on Blender, with an integrated agent, moodboard, generation tools and layer-based painting",
    "kind": "blender",
    "security_grade": "safe",
@@ -155,7 +155,7 @@
   {
    "repo_full_name": "kevinbadi/blender-skills",
    "path": null,
-   "stars": 543,
+   "stars": 550,
    "description": "Blender Skills for Claude Code - 3D product generation and camera animation workflows",
    "kind": "blender",
    "security_grade": "safe",
@@ -165,7 +165,7 @@
   {
    "repo_full_name": "cth9191/blender-to-web",
    "path": null,
-   "stars": 539,
+   "stars": 542,
    "description": "Two agent skills: build a detailed Blender model from a file of numbers with a team of agents, then take it to a live Three.js web page and keep the look.",
    "kind": "blender",
    "security_grade": "safe",
@@ -175,7 +175,7 @@
   {
    "repo_full_name": "squall01337/mixamo-llm-mocap",
    "path": null,
-   "stars": 510,
+   "stars": 512,
    "description": "Turn any video into a Mixamo-rig animation - GVHMR estimator, spec-driven retarget, FK apply in Blender via MCP. Works with any Mixamo character; built to be operated end-to-end by an AI agent.",
    "kind": "blender",
    "security_grade": "safe",
@@ -185,18 +185,8 @@
   {
    "repo_full_name": "mromidev/claude-blender-skills",
    "path": null,
-   "stars": 467,
+   "stars": 474,
    "description": "Free Claude skills for realistic Blender animations: full workflows + the real scripts behind my YouTube videos",
-   "kind": "blender",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "codepawl/creator-generalist",
-   "path": null,
-   "stars": 465,
-   "description": "AI agent skills to be professional at 2D and 3D",
    "kind": "blender",
    "security_grade": "safe",
    "language": "Python",
@@ -205,8 +195,18 @@
   {
    "repo_full_name": "CharlieDreemur/Anyone3D",
    "path": null,
-   "stars": 457,
+   "stars": 467,
    "description": "A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry.",
+   "kind": "blender",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "codepawl/creator-generalist",
+   "path": null,
+   "stars": 466,
+   "description": "AI agent skills to be professional at 2D and 3D",
    "kind": "blender",
    "security_grade": "safe",
    "language": "Python",
@@ -215,7 +215,7 @@
   {
    "repo_full_name": "mifsopo1/MifBlender",
    "path": null,
-   "stars": 429,
+   "stars": 432,
    "description": "Free Blender MCP server and add-on: 741 typed tools for AI-assisted 3D modeling, sculpting, rigging, animation and rendering in a running Blender 3.6-5.3. Works with Claude, Codex, Cursor and other MCP clients. Tested on Windows; macOS contributor-tested; Linux community-tested.",
    "kind": "blender",
    "security_grade": "safe",
@@ -225,7 +225,7 @@
   {
    "repo_full_name": "majidmanzarpour/blender-game-skills",
    "path": null,
-   "stars": 350,
+   "stars": 378,
    "description": "Claude Code, Codex, Antigravity agent skills for game dev in Blender. Turn concept art into rigged, game-ready 3D assets, measured against your references.",
    "kind": "blender",
    "security_grade": "safe",
@@ -255,7 +255,7 @@
   {
    "repo_full_name": "chingswy/unrender",
    "path": null,
-   "stars": 298,
+   "stars": 300,
    "description": "Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstruction, no imported models: every mesh, material and light is code.",
    "kind": "blender",
    "security_grade": "safe",
@@ -263,9 +263,19 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "remi-kailli/blender-procedural-animation-skill",
+   "path": null,
+   "stars": 297,
+   "description": "Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles, hands, contacts).",
+   "kind": "blender",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "NOASSERTION"
+  },
+  {
    "repo_full_name": "elithril/blender-kiln",
    "path": null,
-   "stars": 295,
+   "stars": 296,
    "description": "Claude Code plugin: describe an object or show a photo, and Claude builds a clean 3D model in Blender, for games, the web, AR or 3D printing. It animates characters too. New in 3.0: Kiln Studio, a local page to view, check and fix your models with Claude.",
    "kind": "blender",
    "security_grade": "safe",
@@ -275,7 +285,7 @@
   {
    "repo_full_name": "HoldMyBeer-gg/blenderwright",
    "path": null,
-   "stars": 287,
+   "stars": 295,
    "description": "MCP server for Blender. Hundreds of tools for modeling, materials, rendering and more over a signed local socket, raw Python off by default. Works with Claude, Cursor, Codex, Ollama, llama.cpp, or any MCP client.",
    "kind": "blender",
    "security_grade": "safe",
@@ -283,19 +293,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "remi-kailli/blender-procedural-animation-skill",
-   "path": null,
-   "stars": 283,
-   "description": "Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles, hands, contacts).",
-   "kind": "blender",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "NOASSERTION"
-  },
-  {
    "repo_full_name": "RobLe3/cc-blender-skill",
    "path": null,
-   "stars": 281,
+   "stars": 284,
    "description": "Claude Code skill plugin: drive Blender 5.x like a senior 3D artist via natural language. 10 chain-loadable skills (modeling, materials, lighting, cameras, rendering, animation, export, wireframe-to-3d, pro-workflow). Validated on 6 scene classes.",
    "kind": "blender",
    "security_grade": "safe",
@@ -305,7 +305,7 @@
   {
    "repo_full_name": "S4US/Roqer",
    "path": null,
-   "stars": 247,
+   "stars": 246,
    "description": "An open-source AI agent for Roblox Studio. Builds, scripts, and playtests in your place using your ChatGPT/Claude subscription or custom API.",
    "kind": "blender",
    "security_grade": "safe",
@@ -315,12 +315,32 @@
   {
    "repo_full_name": "Somiona/OpenVibeModel",
    "path": null,
-   "stars": 206,
+   "stars": 221,
    "description": "OH MY MODELLING! Quad-mesh character modeling skills for AI Coding Agents (Claude Code, Codex, Cursor, etc.). Install via npx skills. Work with Blender.",
    "kind": "blender",
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
+  },
+  {
+   "repo_full_name": "Muurrphy/digitize-home",
+   "path": null,
+   "stars": 208,
+   "description": "《电子化自己的家》配套 Codex Skill。手机扫描、尺寸复核、家具试摆与 Blender 建模。源码公开，许可范围外的商用需另行授权。",
+   "kind": "blender",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "Lynays/tressform",
+   "path": null,
+   "stars": 198,
+   "description": "An Agent Skill for stylized continuous thin-sheet anime hair modeling in Blender.",
+   "kind": "blender",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "NOASSERTION"
   },
   {
    "repo_full_name": "samffprice/loopcut",
@@ -333,29 +353,9 @@
    "license": "GPL-3.0"
   },
   {
-   "repo_full_name": "Muurrphy/digitize-home",
-   "path": null,
-   "stars": 181,
-   "description": "《电子化自己的家》配套 Codex Skill。手机扫描、尺寸复核、家具试摆与 Blender 建模。源码公开，许可范围外的商用需另行授权。",
-   "kind": "blender",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "NOASSERTION"
-  },
-  {
-   "repo_full_name": "Lynays/tressform",
-   "path": null,
-   "stars": 172,
-   "description": "An Agent Skill for stylized continuous thin-sheet anime hair modeling in Blender.",
-   "kind": "blender",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "NOASSERTION"
-  },
-  {
    "repo_full_name": "seehiong/blender-mcp-bridge",
    "path": null,
-   "stars": 170,
+   "stars": 171,
    "description": "Automate Blender 3D modeling with AI via MCP — 93 tools for modeling, sculpting, architecture/MEP, materials, and 3D-print prep. Includes Blender Studio: a visual record/replay session editor with a multi-provider AI assistant (Claude, Gemini, OpenRouter) — drive it from n8n, Claude Code, or standalone.",
    "kind": "blender",
    "security_grade": "safe",
@@ -375,7 +375,7 @@
   {
    "repo_full_name": "ifBars/blender-agent-studio",
    "path": null,
-   "stars": 161,
+   "stars": 163,
    "description": "Free, open-source Blender AI plugin for the tools you already use. Codex and Claude Code installers, local MCP tools, editable .blend files and Python source.",
    "kind": "blender",
    "security_grade": "safe",
@@ -385,7 +385,7 @@
   {
    "repo_full_name": "jangtrinh/design-os-3d-blender",
    "path": null,
-   "stars": 154,
+   "stars": 155,
    "description": "AI agent operating system for Blender 5.2: bpy knowledge base, AGENT_OK execution contract, 3D-print production gate, worked keyboard and desktop-robot builds.",
    "kind": "blender",
    "security_grade": "safe",
@@ -435,7 +435,7 @@
   {
    "repo_full_name": "ProfRino/Blender-MCP-Assembly-Skill",
    "path": null,
-   "stars": 123,
+   "stars": 124,
    "description": "Blender Assembly is a geometry-building skill for creating reliable 3D models in Blender via MCP. It helps prevent common modelling errors by planning object connections, using correct primitive scaling, avoiding faulty cylinder rotations, verifying overlaps, and auditing final transforms.",
    "kind": "blender",
    "security_grade": "safe",
@@ -445,7 +445,7 @@
   {
    "repo_full_name": "BetaVersionHQ/beta-version-toon-studio",
    "path": null,
-   "stars": 112,
+   "stars": 113,
    "description": "Turn an idea or your own script into a 9:16 animated cartoon short with Claude Code and Blender.",
    "kind": "blender",
    "security_grade": "safe",
@@ -463,6 +463,16 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "Hash-7777/Opus-5.6_blender_motion_graphics_skill",
+   "path": null,
+   "stars": 108,
+   "description": "Text in, film out: an open source AI agent skill that turns one sentence into a 3D motion graphics video in Blender, with voice cloning, original music and hooks built on psychology.",
+   "kind": "blender",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "bpy-dev/blender-mcp",
    "path": null,
    "stars": 107,
@@ -471,6 +481,16 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "GPL-3.0"
+  },
+  {
+   "repo_full_name": "digitalkeed/blender-agent-skills",
+   "path": null,
+   "stars": 102,
+   "description": "Eight modular agent skills for Blender modeling, materials, lighting, composition and rendering. Includes portfolio artwork, a local installer and an independent scene evaluation.",
+   "kind": "blender",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "NOASSERTION"
   },
   {
    "repo_full_name": "yoruuuchan/create-blender-story-video",
@@ -483,30 +503,20 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "dcc-mcp/dcc-mcp-blender",
+   "path": null,
+   "stars": 100,
+   "description": "Model, unwrap, rig, shade, and render in a live Blender session using typed MCP tools. Inspect and edit Blender scenes directly.",
+   "kind": "blender",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "pranav-deshmukh/blender-mcp",
    "path": null,
    "stars": 100,
    "description": null,
-   "kind": "blender",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "Hash-7777/Opus-5.6_blender_motion_graphics_skill",
-   "path": null,
-   "stars": 99,
-   "description": "Text in, film out: an open source AI agent skill that turns one sentence into a 3D motion graphics video in Blender, with voice cloning, original music and hooks built on psychology.",
-   "kind": "blender",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "dcc-mcp/dcc-mcp-blender",
-   "path": null,
-   "stars": 99,
-   "description": "Model, unwrap, rig, shade, and render in a live Blender session using typed MCP tools. Inspect and edit Blender scenes directly.",
    "kind": "blender",
    "security_grade": "safe",
    "language": "Python",
@@ -533,24 +543,24 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "digitalkeed/blender-agent-skills",
-   "path": null,
-   "stars": 96,
-   "description": "Eight modular agent skills for Blender modeling, materials, lighting, composition and rendering. Includes portfolio artwork, a local installer and an independent scene evaluation.",
-   "kind": "blender",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "NOASSERTION"
-  },
-  {
    "repo_full_name": "sunxiayi/make-blender-education-video-skill",
    "path": null,
-   "stars": 93,
+   "stars": 94,
    "description": "A Codex and Claude Code skill for creating fact-checked cinematic educational videos with Blender",
    "kind": "blender",
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
+  },
+  {
+   "repo_full_name": "sixtysevenlf/dsh-skill-blender-modeling",
+   "path": null,
+   "stars": 87,
+   "description": "DSH skill v1.0 · Blender 建模与装配流程：多 Agent 分工范式（冻结 spec/写作用域/接口表）、参考图形体还原、六条必踩的坑、十道数值门装配审计；23 条配方；配套插件 dsh-blender-plugin v1.0.0",
+   "kind": "blender",
+   "security_grade": "safe",
+   "language": null,
+   "license": "NOASSERTION"
   },
   {
    "repo_full_name": "mezallastudio/antigravity-blender-mcp",
@@ -561,16 +571,6 @@
    "security_grade": "safe",
    "language": "TypeScript",
    "license": null
-  },
-  {
-   "repo_full_name": "sixtysevenlf/dsh-skill-blender-modeling",
-   "path": null,
-   "stars": 86,
-   "description": "DSH skill v1.0 · Blender 建模与装配流程：多 Agent 分工范式（冻结 spec/写作用域/接口表）、参考图形体还原、六条必踩的坑、十道数值门装配审计；23 条配方；配套插件 dsh-blender-plugin v1.0.0",
-   "kind": "blender",
-   "security_grade": "safe",
-   "language": null,
-   "license": "NOASSERTION"
   },
   {
    "repo_full_name": "PHUMWIWAT/3d-inflate",
@@ -635,7 +635,7 @@
   {
    "repo_full_name": "BetaVersionHQ/beta-version-blox-studio",
    "path": null,
-   "stars": 66,
+   "stars": 67,
    "description": "Turn an idea or your own script into a 9:16 blocky 3D animated short with Claude Code and Blender.",
    "kind": "blender",
    "security_grade": "safe",
@@ -645,7 +645,7 @@
   {
    "repo_full_name": "manfye/blender-film-making",
    "path": null,
-   "stars": 45,
+   "stars": 48,
    "description": "Claude Code skills that make path-traced, scored animated shorts entirely from Python in headless Blender",
    "kind": "blender",
    "security_grade": "safe",
@@ -655,7 +655,7 @@
   {
    "repo_full_name": "SaiSubhashYeniganti/got-intro-for-your-city",
    "path": null,
-   "stars": 29,
+   "stars": 30,
    "description": "Create a Game of Thrones-inspired intro for your own city with Blender and an AI agent. Includes an editable Charminar example and a guided city workflow.",
    "kind": "blender",
    "security_grade": "safe",
@@ -665,7 +665,7 @@
   {
    "repo_full_name": "actorgunmin-cmd/blender-one-take",
    "path": null,
-   "stars": 21,
+   "stars": 22,
    "description": "Blender 원테이크 CG 자동 제작 스킬 · 장면과 카메라 설계, 3D 점화 효과, Cycles 렌더, 영상 검수와 부분 재렌더 · 한국어 지침서와 실습",
    "kind": "blender",
    "security_grade": "safe",
@@ -685,7 +685,7 @@
   {
    "repo_full_name": "zerakii12/blender-exploded-macro",
    "path": null,
-   "stars": 16,
+   "stars": 19,
    "description": "Blender 多机位产品拆解 · 三套 Cycles 示例、五次微距悬停与整机归位 | A Codex skill for cinematic exploded views and macro camera moves.",
    "kind": "blender",
    "security_grade": "safe",
@@ -723,6 +723,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "rkstory1/realcast",
+   "path": null,
+   "stars": 6,
+   "description": "Claude Code skill: realistic 3D explainer Shorts rendered in real Blender (MPFB people, x-ray views, one smooth camera), from a topic to upload",
+   "kind": "blender",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "JasmyLab-JANCTION/janction-render",
    "path": null,
    "stars": 5,
@@ -733,19 +743,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "rkstory1/realcast",
-   "path": null,
-   "stars": 5,
-   "description": "Claude Code skill: realistic 3D explainer Shorts rendered in real Blender (MPFB people, x-ray views, one smooth camera), from a topic to upload",
-   "kind": "blender",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "CoplayDev/unity-mcp",
    "path": null,
-   "stars": 17119,
+   "stars": 17169,
    "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
    "kind": "unity",
    "security_grade": "safe",
@@ -755,7 +755,7 @@
   {
    "repo_full_name": "IvanMurzak/Unity-MCP",
    "path": null,
-   "stars": 4906,
+   "stars": 4910,
    "description": "AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.",
    "kind": "unity",
    "security_grade": "safe",
@@ -775,7 +775,7 @@
   {
    "repo_full_name": "Besty0728/Unity-Skills",
    "path": null,
-   "stars": 2015,
+   "stars": 2020,
    "description": "AI automation skills specifically designed for Unity",
    "kind": "unity",
    "security_grade": "safe",
@@ -785,7 +785,7 @@
   {
    "repo_full_name": "Unity-Technologies/skills",
    "path": null,
-   "stars": 1444,
+   "stars": 1451,
    "description": "A collection of reusable skills for AI coding agents — prompts, slash commands, and tools built for Unity workflows",
    "kind": "unity",
    "security_grade": "safe",
@@ -825,7 +825,7 @@
   {
    "repo_full_name": "isuzu-shiranui/UnityMCP",
    "path": null,
-   "stars": 354,
+   "stars": 356,
    "description": "Drive the Unity Editor from an AI agent or the terminal. The Editor serves MCP itself over HTTP, so there is no second process to run, and the isuzu-unity-cli command needs no Node or .NET runtime.",
    "kind": "unity",
    "security_grade": "safe",
@@ -905,7 +905,7 @@
   {
    "repo_full_name": "MRCalderon3D/everything-game-dev-code",
    "path": null,
-   "stars": 127,
+   "stars": 128,
    "description": "A universal scaffold for AI-assisted game development. 42 agents, 51 commands, 86 skills. Multi-engine (Unity, Unreal, Godot, HTML). Multi-harness (Claude Code, Codex, Cursor, OpenCode, Kiro).",
    "kind": "unity",
    "security_grade": "safe",
@@ -1035,7 +1035,7 @@
   {
    "repo_full_name": "htdt/godogen",
    "path": null,
-   "stars": 7956,
+   "stars": 7963,
    "description": "Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well",
    "kind": "godot",
    "security_grade": "safe",
@@ -1045,7 +1045,7 @@
   {
    "repo_full_name": "hi-godot/godot-ai",
    "path": null,
-   "stars": 4411,
+   "stars": 4437,
    "description": "Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.",
    "kind": "godot",
    "security_grade": "safe",
@@ -1055,7 +1055,7 @@
   {
    "repo_full_name": "jame581/GodotPrompter",
    "path": null,
-   "stars": 1104,
+   "stars": 1109,
    "description": "Agentic skills framework for Godot 4.x. Domain-specific skills for AI coding agents (Claude Code, Copilot, Antigravity, Cursor)",
    "kind": "godot",
    "security_grade": "safe",
@@ -1065,7 +1065,7 @@
   {
    "repo_full_name": "yurineko73/Godot-MCP-Native",
    "path": null,
-   "stars": 922,
+   "stars": 924,
    "description": "一款支持godot开源引擎的的mcp插件，支持常见godot引擎操作，使用Godot原生实现MCPServer，无需安装依赖，开箱即用，支持多种AI工具调用。An MCP plugin that supports the open-source Godot engine, enabling common Godot engine operations. It implements the MCP Server using Godot's native HTTP, requires no dependency installation, is ready to use out of the box, and supports invocation by various AI tools.",
    "kind": "godot",
    "security_grade": "safe",
@@ -1095,7 +1095,7 @@
   {
    "repo_full_name": "tugcantopaloglu/godot-mcp",
    "path": null,
-   "stars": 579,
+   "stars": 585,
    "description": "MCP server for full Godot 4.x engine control: 162 tools for AI-driven game development (GDScript and C#/.NET). Tested with Godot 4.7.",
    "kind": "godot",
    "security_grade": "safe",
@@ -1115,7 +1115,7 @@
   {
    "repo_full_name": "IvanMurzak/Godot-MCP",
    "path": null,
-   "stars": 474,
+   "stars": 476,
    "description": "Godot-MCP — Model Context Protocol (MCP) integration for the Godot Engine. AI tools for the Godot Editor in C#, with cloud connection to ai-game.dev. Apache-2.0.",
    "kind": "godot",
    "security_grade": "safe",
@@ -1135,7 +1135,7 @@
   {
    "repo_full_name": "kanaworksai-hue/effekseer-vfx-skill",
    "path": null,
-   "stars": 322,
+   "stars": 329,
    "description": "Agent skills that make real-time game VFX: procedural Effekseer effects, video-model flipbooks, or both, played in Godot and Unity (Claude Code, Codex and other Agent Skills hosts).",
    "kind": "godot",
    "security_grade": "safe",
@@ -1165,7 +1165,7 @@
   {
    "repo_full_name": "NPGameDev/godot-mcp-toolkit",
    "path": null,
-   "stars": 184,
+   "stars": 186,
    "description": "A Godot 4.2+ editor plugin that lets AI coding assistants work inside the editor over the Model Context Protocol. Consolidated tools cover 150+ operations across scenes, scripts, nodes, and playtests, and a GDScript extension API lets any project add its own tools. Pairs with the godot-mcp-server npm bridge; runs locally.",
    "kind": "godot",
    "security_grade": "safe",
@@ -1175,7 +1175,7 @@
   {
    "repo_full_name": "Erodenn/godot-mcp-runtime",
    "path": null,
-   "stars": 127,
+   "stars": 128,
    "description": "A lightweight, zero-footprint TypeScript MCP server that lets AI assistants drive the Godot 4.x game engine.",
    "kind": "godot",
    "security_grade": "safe",
@@ -1185,7 +1185,7 @@
   {
    "repo_full_name": "hybridindie/godot-mcp",
    "path": null,
-   "stars": 109,
+   "stars": 112,
    "description": "Combination of Godot Addon and MCP server for AI driven development — drive a live Godot editor from an AI agent",
    "kind": "godot",
    "security_grade": "safe",
@@ -1295,7 +1295,7 @@
   {
    "repo_full_name": "EpicGames/unreal-engine-skills-for-claude-code-plugin",
    "path": null,
-   "stars": 2278,
+   "stars": 2291,
    "description": null,
    "kind": "unreal",
    "security_grade": "safe",
@@ -1305,7 +1305,7 @@
   {
    "repo_full_name": "chongdashu/unreal-mcp",
    "path": null,
-   "stars": 2210,
+   "stars": 2211,
    "description": "Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP).",
    "kind": "unreal",
    "security_grade": "safe",
@@ -1315,7 +1315,7 @@
   {
    "repo_full_name": "ChiR24/Unreal_mcp",
    "path": null,
-   "stars": 1184,
+   "stars": 1190,
    "description": "EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9: levels, Blueprints, UI, materials, effects and more.",
    "kind": "unreal",
    "security_grade": "safe",
@@ -1325,7 +1325,7 @@
   {
    "repo_full_name": "Natfii/UnrealClaude",
    "path": null,
-   "stars": 1139,
+   "stars": 1140,
    "description": "Claude Code CLI integration for Unreal Engine 5.7 - Get AI coding assistance with built-in UE5.7 documentation context directly in the editor.",
    "kind": "unreal",
    "security_grade": "caution",
@@ -1345,7 +1345,7 @@
   {
    "repo_full_name": "kevinpbuckley/VibeUE",
    "path": null,
-   "stars": 871,
+   "stars": 873,
    "description": "Unreal Engine Vibe Coding tool",
    "kind": "unreal",
    "security_grade": "safe",
@@ -1365,7 +1365,7 @@
   {
    "repo_full_name": "db-lyon/ue-mcp",
    "path": null,
-   "stars": 563,
+   "stars": 567,
    "description": "Complete Unreal Engine development toolkit exposed as MCP tools.",
    "kind": "unreal",
    "security_grade": "safe",
@@ -1395,7 +1395,7 @@
   {
    "repo_full_name": "wellingfeng/UltraGameStudio",
    "path": null,
-   "stars": 400,
+   "stars": 401,
    "description": "UltraGameStudio - AI coding agent for game development: engine workflows, gameplay code, and asset generation.",
    "kind": "unreal",
    "security_grade": "safe",
@@ -1425,7 +1425,7 @@
   {
    "repo_full_name": "softdaddy-o/soft-ue-cli",
    "path": null,
-   "stars": 220,
+   "stars": 221,
    "description": "Python CLI + UE plugin that lets Claude Code (AI coding agent) control Unreal Engine in real time. Spawn actors, edit blueprints, call functions, capture screenshots, manage PIE sessions, and more -- all from the terminal. Works with UE5 editor and packaged builds via an in-process HTTP bridge.",
    "kind": "unreal",
    "security_grade": "safe",
@@ -1435,7 +1435,7 @@
   {
    "repo_full_name": "GenOrca/unreal-mcp",
    "path": null,
-   "stars": 154,
+   "stars": 155,
    "description": "Unreal Engine MCP Server: Control UE5 with Claude & AI Agents. Supports Python and C++ for custom tool development.",
    "kind": "unreal",
    "security_grade": "safe",
@@ -1565,7 +1565,7 @@
   {
    "repo_full_name": "wrong-nebula/sculta",
    "path": null,
-   "stars": 41098,
+   "stars": 41742,
    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "kind": "cad",
    "security_grade": "safe",
@@ -1575,7 +1575,7 @@
   {
    "repo_full_name": "neka-nat/freecad-mcp",
    "path": null,
-   "stars": 3915,
+   "stars": 3928,
    "description": "FreeCAD MCP(Model Context Protocol) server",
    "kind": "cad",
    "security_grade": "safe",
@@ -1585,7 +1585,7 @@
   {
    "repo_full_name": "wzyn20051216/solidworks-automation-skill",
    "path": null,
-   "stars": 3689,
+   "stars": 3724,
    "description": "Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automation.",
    "kind": "cad",
    "security_grade": "safe",
@@ -1595,7 +1595,7 @@
   {
    "repo_full_name": "jingcheng-chen/rhinomcp",
    "path": null,
-   "stars": 1290,
+   "stars": 1292,
    "description": "RhinoMCP connects Rhino 3D to AI Agent through the Model Context Protocol (MCP)",
    "kind": "cad",
    "security_grade": "safe",
@@ -1605,7 +1605,7 @@
   {
    "repo_full_name": "ghbalf/freecad-ai",
    "path": null,
-   "stars": 682,
+   "stars": 684,
    "description": "AI-powered assistant workbench for FreeCAD — generate 3D models from natural language",
    "kind": "cad",
    "security_grade": "safe",
@@ -1625,7 +1625,7 @@
   {
    "repo_full_name": "anteloc/ldraw-nova",
    "path": null,
-   "stars": 628,
+   "stars": 629,
    "description": "Agent tooling for generative LEGO models building, built with Astra and Opus 5.5, powered by Jev",
    "kind": "cad",
    "security_grade": "safe",
@@ -1635,7 +1635,7 @@
   {
    "repo_full_name": "SpatiaOS/Procedura",
    "path": null,
-   "stars": 515,
+   "stars": 516,
    "description": "Agentic 3D Modeling with Procedural Control — turns a text prompt into an editable parametric program, with optional per-part materials and articulation.",
    "kind": "cad",
    "security_grade": "safe",
@@ -1645,7 +1645,7 @@
   {
    "repo_full_name": "leandrodaf/3d-new-era-ai",
    "path": null,
-   "stars": 443,
+   "stars": 446,
    "description": "Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP server: your AI agent draws walls, furnishes rooms, checks lighting and ergonomics, and renders photos — live, on your own machine.",
    "kind": "cad",
    "security_grade": "safe",
@@ -1655,7 +1655,7 @@
   {
    "repo_full_name": "ShuaixinHuang/sculta-rattle",
    "path": null,
-   "stars": 336,
+   "stars": 346,
    "description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical assemblies for interference.",
    "kind": "cad",
    "security_grade": "safe",
@@ -1665,7 +1665,7 @@
   {
    "repo_full_name": "codeofaxel/Kiln",
    "path": null,
-   "stars": 336,
+   "stars": 340,
    "description": "3D printing MCP server and skill. Your AI agent designs a 3D model, checks it, then prints it on your 3D printer or gets it mailed to you. Text to CAD and STL files, with version control for every design. Bambu Lab MCP, Klipper MCP and OctoPrint MCP server in one. For Claude, ChatGPT, GitHub Copilot, Codex and more.",
    "kind": "cad",
    "security_grade": "safe",
@@ -1685,7 +1685,7 @@
   {
    "repo_full_name": "Cai-aa/CAD-Agent-Hub",
    "path": null,
-   "stars": 284,
+   "stars": 283,
    "description": "MCP servers and automation bridges for CATIA, SolidWorks, Siemens NX, and Autodesk Fusion",
    "kind": "cad",
    "security_grade": "safe",
@@ -1695,7 +1695,7 @@
   {
    "repo_full_name": "jdilla1277/agentcad",
    "path": null,
-   "stars": 271,
+   "stars": 272,
    "description": "CAD CLI and MCP server for AI agents",
    "kind": "cad",
    "security_grade": "safe",
@@ -1725,7 +1725,7 @@
   {
    "repo_full_name": "pzfreo/build123d-mcp",
    "path": null,
-   "stars": 218,
+   "stars": 221,
    "description": "MCP server for build123d to improve AI cognition when creating 3D CAD models",
    "kind": "cad",
    "security_grade": "safe",
@@ -1735,7 +1735,7 @@
   {
    "repo_full_name": "RobertCoop/openscad-mcp",
    "path": null,
-   "stars": 195,
+   "stars": 196,
    "description": "A Model Context Protocol (MCP) server for OpenSCAD 3D modeling and rendering",
    "kind": "cad",
    "security_grade": "safe",
@@ -1755,7 +1755,7 @@
   {
    "repo_full_name": "contextform/freecad-mcp",
    "path": null,
-   "stars": 146,
+   "stars": 147,
    "description": "FreeCAD MCP - Open-source Model Context Protocol server for FreeCAD automation",
    "kind": "cad",
    "security_grade": "safe",
@@ -1793,6 +1793,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "laszapens/Atta",
+   "path": null,
+   "stars": 77,
+   "description": "Parametric CAD kernel for LLMs: spec-driven geometry, measured facts, three-state verification, Blender-backed delivery",
+   "kind": "cad",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "blwfish/freecad-mcp",
    "path": null,
    "stars": 76,
@@ -1801,16 +1811,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "LGPL-2.1"
-  },
-  {
-   "repo_full_name": "laszapens/Atta",
-   "path": null,
-   "stars": 76,
-   "description": "Parametric CAD kernel for LLMs: spec-driven geometry, measured facts, three-state verification, Blender-backed delivery",
-   "kind": "cad",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "Svetlana-DAO-LLC/cad-agent",
@@ -1835,7 +1835,7 @@
   {
    "repo_full_name": "joeseesun/qiaomu-3d",
    "path": null,
-   "stars": 57,
+   "stars": 58,
    "description": "用内置的 Forma 引擎（纯 Rust 无头 3D 建模，原生 + WASM，已打包，无需安装 Blender）把一句话描述变成水密 3D 模型：参数化建模、自动水密校验、4 视图 PNG 渲染、导出 GLB/STL/3MF/STEP/OBJ/SVG 图纸，并一键生成可拖动旋转的 3D 网页。 触发：用户说 做个 3D 模型、建模、生成 3D、3D 打印零件、画个齿轮/外壳/支架/螺栓/杯子/纸飞机、导出 STL/GLB/3MF/STEP、渲染 3D 预览图、做一个 3D 网页/3D 展示页、headless Blender 替代、create a 3D model, CAD part, m",
    "kind": "cad",
    "security_grade": "safe",
@@ -1883,6 +1883,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "QromaDigital/sculptis",
+   "path": null,
+   "stars": 7,
+   "description": "Fast, small 3D modelling and rendering engine for AI agents, written in Blood",
+   "kind": "cad",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "craftlab-ai/forma-skill",
    "path": null,
    "stars": 7,
@@ -1903,19 +1913,9 @@
    "license": "Apache-2.0"
   },
   {
-   "repo_full_name": "QromaDigital/sculptis",
-   "path": null,
-   "stars": 5,
-   "description": "Fast, small 3D modelling and rendering engine for AI agents, written in Blood",
-   "kind": "cad",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "cl0nazepamm/3dsmax-mcp",
    "path": null,
-   "stars": 496,
+   "stars": 499,
    "description": "3ds Max MCP server",
    "kind": "dcc",
    "security_grade": "safe",
@@ -1975,7 +1975,7 @@
   {
    "repo_full_name": "pascalorg/editor",
    "path": null,
-   "stars": 27020,
+   "stars": 27074,
    "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -1985,7 +1985,7 @@
   {
    "repo_full_name": "img2threejs/img2threejs",
    "path": null,
-   "stars": 24101,
+   "stars": 24193,
    "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -1995,7 +1995,7 @@
   {
    "repo_full_name": "doorlessai/explainer-video",
    "path": null,
-   "stars": 7377,
+   "stars": 7671,
    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2005,7 +2005,7 @@
   {
    "repo_full_name": "CloudAI-X/threejs-skills",
    "path": null,
-   "stars": 5797,
+   "stars": 5834,
    "description": null,
    "kind": "web3d",
    "security_grade": "safe",
@@ -2015,7 +2015,7 @@
   {
    "repo_full_name": "majidmanzarpour/threejs-game-skills",
    "path": null,
-   "stars": 4077,
+   "stars": 4091,
    "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2025,7 +2025,7 @@
   {
    "repo_full_name": "Aaryan1524/Visualize",
    "path": null,
-   "stars": 3278,
+   "stars": 3334,
    "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2035,7 +2035,7 @@
   {
    "repo_full_name": "achimala/dream-loop",
    "path": null,
-   "stars": 2928,
+   "stars": 2937,
    "description": "Agent skill for impressive 3D visuals using Blender + image gen + subagent critic",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2045,8 +2045,18 @@
   {
    "repo_full_name": "viettranx/3dviz-pro-max",
    "path": null,
-   "stars": 1923,
+   "stars": 1934,
    "description": "Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Codex plugin, 223 recipes, 440 knowledge records, 22 proved kits, 37 runnable studies.",
+   "kind": "web3d",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "fournarin/claymation",
+   "path": null,
+   "stars": 1728,
+   "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
    "kind": "web3d",
    "security_grade": "safe",
    "language": "JavaScript",
@@ -2065,7 +2075,7 @@
   {
    "repo_full_name": "dgreenheck/webgpu-claude-skill",
    "path": null,
-   "stars": 1326,
+   "stars": 1328,
    "description": "A Claude skill for developing WebGPU applications with Three.js",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2075,7 +2085,7 @@
   {
    "repo_full_name": "codepawl/crucible",
    "path": null,
-   "stars": 1249,
+   "stars": 1253,
    "description": "An open optimized 3D engine you run in your own pages",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2085,7 +2095,7 @@
   {
    "repo_full_name": "fahniazz/shorts-studio-skills",
    "path": null,
-   "stars": 1229,
+   "stars": 1252,
    "description": "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2095,7 +2105,7 @@
   {
    "repo_full_name": "Moh4696/inkworks-skill",
    "path": null,
-   "stars": 1227,
+   "stars": 1243,
    "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2105,7 +2115,7 @@
   {
    "repo_full_name": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
    "path": null,
-   "stars": 1221,
+   "stars": 1224,
    "description": "A three.js agent skills for producing awesome graphics for scenes and games",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2115,7 +2125,7 @@
   {
    "repo_full_name": "AirsupHQ/machine-skill",
    "path": null,
-   "stars": 954,
+   "stars": 959,
    "description": "Describe any machine in one line. Claude builds a photoreal, physics based, interactive simulation of it in one HTML file, plus the film to post it. An open source Claude Code skill.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2125,7 +2135,7 @@
   {
    "repo_full_name": "Moh4696/open-3d-skills",
    "path": null,
-   "stars": 922,
+   "stars": 938,
    "description": "Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude Code, Codex, Cursor, Gemini CLI.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2135,7 +2145,7 @@
   {
    "repo_full_name": "lhlGitHub/threejs-architecture-effects",
    "path": null,
-   "stars": 896,
+   "stars": 898,
    "description": "An Agent Skill for building interactive, self-assembling 3D architecture with Three.js.  一个用 Three.js 生成可交互、可动态建造 3D 建筑的 Agent Skill。",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2145,7 +2155,7 @@
   {
    "repo_full_name": "sloemo01/diorama",
    "path": null,
-   "stars": 856,
+   "stars": 858,
    "description": "Playbook and Three.js code kit for detailed dioramas: classic pixel art, stroked toon or pixel + stroke; two intake gates for look and model sourcing; free orbit, palette snap and ink; animated toy-scale cast; per-entity frame QA.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2155,7 +2165,7 @@
   {
    "repo_full_name": "HRuiCcc/RuiC-card-skill",
    "path": null,
-   "stars": 774,
+   "stars": 773,
    "description": "全息闪卡通用 Agent Skill，不挑宿主、多模态模型都能用：一句话生成可拖转、会流光、带层次景深的 3D 闪卡网页，附可编辑 Blender 工程 · A host-agnostic Agent Skill: turn one sentence into an interactive 3D holographic card page with layered parallax, plus an editable Blender project.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2165,7 +2175,7 @@
   {
    "repo_full_name": "op7418/guizang-game-skill",
    "path": null,
-   "stars": 695,
+   "stars": 701,
    "description": "歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code / Codex that builds a playable browser 3D action game with AI-generated assets (three.js, single-HTML). Playable demo included.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2175,7 +2185,7 @@
   {
    "repo_full_name": "Nyxera0x/cutaway",
    "path": null,
-   "stars": 687,
+   "stars": 691,
    "description": "A Claude Code skill that turns one picture into a 3D object that takes itself apart: built in three.js from code, checked against the picture, filmed at 60 fps with a synced score.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2185,7 +2195,7 @@
   {
    "repo_full_name": "StarKnightt/world-taste",
    "path": null,
-   "stars": 498,
+   "stars": 505,
    "description": "Gives your coding agent taste for 3D worlds. Art direction, real references and a browser check for Three.js builds.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2195,7 +2205,7 @@
   {
    "repo_full_name": "michaelheina/threejs-cinematic-skill-for-agents",
    "path": null,
-   "stars": 462,
+   "stars": 469,
    "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2205,7 +2215,7 @@
   {
    "repo_full_name": "aimrdy/dotta-experiments",
    "path": null,
-   "stars": 411,
+   "stars": 433,
    "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2215,7 +2225,7 @@
   {
    "repo_full_name": "instruktlabs/kiln",
    "path": null,
-   "stars": 383,
+   "stars": 385,
    "description": "Build and revise procedural 3D assets with your coding agent. Local MCP server, CLI and TypeScript engine with rendered review, editable source and GLB export.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2225,7 +2235,7 @@
   {
    "repo_full_name": "DanteboIz420/immersive-section-skill",
    "path": null,
-   "stars": 320,
+   "stars": 322,
    "description": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2245,7 +2255,7 @@
   {
    "repo_full_name": "DmitriyGolub/threejs-devtools-mcp",
    "path": null,
-   "stars": 163,
+   "stars": 162,
    "description": "Three.js MCP server — inspect and edit scenes, materials, shaders, lights in real time from any AI agent",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2253,9 +2263,29 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "codesiddhant/3d-animator-lite",
+   "path": null,
+   "stars": 139,
+   "description": "3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no credits. Text to 3D video with ocean, clouds, rain, lightning, motion blur, seamless loops, 4K. Works with Codex and Antigravity. Live demo inside.",
+   "kind": "web3d",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "f/face-3d-skill",
+   "path": null,
+   "stars": 132,
+   "description": "Claude Code skill: turn a few phone videos of your face into a realistic 3D head that moves, in the browser and in Blender",
+   "kind": "web3d",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "mintdotgg/mint-threejs-skills",
    "path": null,
-   "stars": 129,
+   "stars": 130,
    "description": "Agent skills for Claude Code, Codex, and Cursor to build Three.js apps and games with GLB 3D models from Mint's hosted 3D MCP server (paid Credits for AI generation; 9,251 free CC0 models).",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2275,22 +2305,12 @@
   {
    "repo_full_name": "matinsizen/ai-3d-animator-skill",
    "path": null,
-   "stars": 119,
+   "stars": 123,
    "description": "🎬 AI Agent Skill that turns any LLM into a professional 3D artist & animator — Three.js + Blender pipelines, 14 art styles, 5 rigged example models (human, cat, jet, robot, car), film-grade animation & sound design. Live demos included.",
    "kind": "web3d",
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "codesiddhant/3d-animator-lite",
-   "path": null,
-   "stars": 107,
-   "description": "3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no credits. Text to 3D video with ocean, clouds, rain, lightning, motion blur, seamless loops, 4K. Works with Codex and Antigravity. Live demo inside.",
-   "kind": "web3d",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "NOASSERTION"
   },
   {
    "repo_full_name": "iart-ai/webgl-animation-skills",
@@ -2303,30 +2323,10 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "fournarin/claymation",
-   "path": null,
-   "stars": 78,
-   "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
-   "kind": "web3d",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "icejyzy0430/open-model-workbench",
    "path": null,
    "stars": 71,
    "description": "开箱即用的 3D 模型构图工作台 Codex Skill。",
-   "kind": "web3d",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "f/face-3d-skill",
-   "path": null,
-   "stars": 65,
-   "description": "Claude Code skill: turn a few phone videos of your face into a realistic 3D head that moves, in the browser and in Blender",
    "kind": "web3d",
    "security_grade": "safe",
    "language": "Python",
@@ -2341,6 +2341,16 @@
    "security_grade": "safe",
    "language": null,
    "license": null
+  },
+  {
+   "repo_full_name": "bangtutorial/bang-animation-roblox",
+   "path": null,
+   "stars": 55,
+   "description": "Agent skill for narrated 3D kids' Shorts with blocky avatar characters, built in three.js: synopsis → voice-over script → HTML preview player → GPU MP4.",
+   "kind": "web3d",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
   },
   {
    "repo_full_name": "tsogjavklann/awwwards-3d",
@@ -2365,7 +2375,7 @@
   {
    "repo_full_name": "dongliang1993/3d-card-master",
    "path": null,
-   "stars": 32,
+   "stars": 33,
    "description": "Offline 3D paper-cut greeting card skill for Claude Code / Codex (Three.js, cold-press relief & gold foil). PolyForm Noncommercial 1.0.0",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2375,7 +2385,7 @@
   {
    "repo_full_name": "czlonkowski/blender-web-3d-skill",
    "path": null,
-   "stars": 22,
+   "stars": 23,
    "description": "Claude Code skill: build and publish 3D models with headless Blender + Three.js — managed scripts, GLB export, draw-call optimization, and the debugging lessons",
    "kind": "web3d",
    "security_grade": "safe",
@@ -2453,6 +2463,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "aiuniqreate/make-3d-look-real",
+   "path": null,
+   "stars": 10,
+   "description": "Free Claude skill: ten checked steps that take a flat three.js scene to a cinematic one",
+   "kind": "web3d",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "nirholas/3d-scene-mcp",
    "path": null,
    "stars": 10,
@@ -2461,16 +2481,6 @@
    "security_grade": "safe",
    "language": "JavaScript",
    "license": "NOASSERTION"
-  },
-  {
-   "repo_full_name": "aiuniqreate/make-3d-look-real",
-   "path": null,
-   "stars": 9,
-   "description": "Free Claude skill: ten checked steps that take a flat three.js scene to a cinematic one",
-   "kind": "web3d",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
   },
   {
    "repo_full_name": "jiangyurong609/motion-pages",
@@ -2503,9 +2513,19 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "zhudaandzhuer/zhuda-laya-engine",
+   "path": null,
+   "stars": 5,
+   "description": "Open-source game engine made to be driven by coding agents: 2D, 3D and Spine on LayaAir 3.4.2, in TypeScript from the command line. 61 routes, 9 playable reference games, MCP tools. Play them in the browser ↓",
+   "kind": "web3d",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "NOASSERTION"
+  },
+  {
    "repo_full_name": "Bndrwe/bob",
    "path": null,
-   "stars": 4554,
+   "stars": 4768,
    "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
    "kind": "gen3d",
    "security_grade": "safe",
@@ -2515,7 +2535,7 @@
   {
    "repo_full_name": "voyager-so/vork",
    "path": null,
-   "stars": 2884,
+   "stars": 2901,
    "description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
    "kind": "gen3d",
    "security_grade": "safe",
@@ -2535,7 +2555,7 @@
   {
    "repo_full_name": "lurkar/just-add-z",
    "path": null,
-   "stars": 298,
+   "stars": 303,
    "description": "A 3D workspace Claude drives from the chat: models from pictures, bones, animations, skill effects and game-ready exports. No Blender needed.",
    "kind": "gen3d",
    "security_grade": "safe",
@@ -2565,7 +2585,7 @@
   {
    "repo_full_name": "felixbfx/MuleCreate",
    "path": null,
-   "stars": 135,
+   "stars": 136,
    "description": "Sketch in 3D space with lines – and hand the sketch to an AI that builds it in Houdini or Blender. Alpha.",
    "kind": "gen3d",
    "security_grade": "safe",
@@ -2593,6 +2613,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "SnapHead3D/SnapHead",
+   "path": null,
+   "stars": 82,
+   "description": "Realistic 3D heads from a single photo",
+   "kind": "gen3d",
+   "security_grade": "caution",
+   "language": "Python",
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "matthieuhuguet/substance-designer-mcp",
    "path": null,
    "stars": 79,
@@ -2601,16 +2631,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "SnapHead3D/SnapHead",
-   "path": null,
-   "stars": 78,
-   "description": "Realistic 3D heads from a single photo",
-   "kind": "gen3d",
-   "security_grade": "caution",
-   "language": "Python",
-   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "zorrobyte/asset-studio",
@@ -2655,11 +2675,21 @@
   {
    "repo_full_name": "droppedoutofcontext/claude-3d-character-skill",
    "path": null,
-   "stars": 15,
+   "stars": 16,
    "description": "Claude Code skill for stylized 3D game characters from concept art: Blender script or image-to-3D, reviewer loop with numeric fixes, three.js secondary motion. Example: Hoodling.",
    "kind": "gen3d",
    "security_grade": "safe",
    "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Haoming9527/realistic",
+   "path": null,
+   "stars": 11,
+   "description": "A skill for coding agents to build and refine photorealistic 3D scenes, films, and interactive walkthroughs in Blender, Three.js, Godot, and Unreal Engine.",
+   "kind": "gen3d",
+   "security_grade": "safe",
+   "language": "Python",
    "license": "MIT"
   },
   {
@@ -2670,16 +2700,6 @@
    "kind": "gen3d",
    "security_grade": "safe",
    "language": "Rust",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "Haoming9527/realistic",
-   "path": null,
-   "stars": 10,
-   "description": "A skill for coding agents to build and refine photorealistic 3D scenes, films, and interactive walkthroughs in Blender, Three.js, Godot, and Unreal Engine.",
-   "kind": "gen3d",
-   "security_grade": "safe",
-   "language": "Python",
    "license": "MIT"
   },
   {

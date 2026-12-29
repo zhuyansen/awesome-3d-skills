@@ -9,6 +9,16 @@
   "file": "3DSceneAgent__Vibe3DScene.jpg",
   "still": "3DSceneAgent__Vibe3DScene.jpg"
  },
+ "ATOI-Ming/FreeCAD-MCP": {
+  "repo": "ATOI-Ming/FreeCAD-MCP",
+  "url": "https://raw.githubusercontent.com/ATOI-Ming/FreeCAD-MCP/main/assets/freecad.gif",
+  "alt": "Demo Animation",
+  "score": 4.45,
+  "type": "image/gif",
+  "bytes": 3540478,
+  "file": "ATOI-Ming__FreeCAD-MCP.gif",
+  "still": "ATOI-Ming__FreeCAD-MCP.jpg"
+ },
  "BetaVersionHQ/beta-version-blox-studio": {
   "repo": "BetaVersionHQ/beta-version-blox-studio",
   "url": "https://raw.githubusercontent.com/BetaVersionHQ/beta-version-blox-studio/HEAD/docs/gallery.png",
@@ -18,6 +28,16 @@
   "bytes": 952389,
   "file": "BetaVersionHQ__beta-version-blox-studio.jpg",
   "still": "BetaVersionHQ__beta-version-blox-studio.jpg"
+ },
+ "BetaVersionHQ/beta-version-toon-studio": {
+  "repo": "BetaVersionHQ/beta-version-toon-studio",
+  "url": "https://raw.githubusercontent.com/BetaVersionHQ/beta-version-toon-studio/HEAD/docs/gallery.png",
+  "alt": "Stills from shorts made with Toon Studio",
+  "score": 1.55,
+  "type": "image/png",
+  "bytes": 1433192,
+  "file": "BetaVersionHQ__beta-version-toon-studio.jpg",
+  "still": "BetaVersionHQ__beta-version-toon-studio.jpg"
  },
  "Bndrwe/bob": {
   "repo": "Bndrwe/bob",
@@ -38,6 +58,16 @@
   "bytes": 7907060,
   "file": "CesiumGS__cesiumjs-ai-starter-app.gif",
   "still": "CesiumGS__cesiumjs-ai-starter-app.jpg"
+ },
+ "CharlieDreemur/Anyone3D": {
+  "repo": "CharlieDreemur/Anyone3D",
+  "url": "https://raw.githubusercontent.com/CharlieDreemur/Anyone3D/HEAD/media/sam-v2-views.png",
+  "alt": "Sam V2 from the front, at 33° and in profile. Click to download the Blender 4.5 ",
+  "score": 1.95,
+  "type": "image/png",
+  "bytes": 1781077,
+  "file": "CharlieDreemur__Anyone3D.jpg",
+  "still": "CharlieDreemur__Anyone3D.jpg"
  },
  "CheshireJCat/blender": {
   "repo": "CheshireJCat/blender",
@@ -179,6 +209,26 @@
   "file": "Glade-tool__glade-mcp.gif",
   "still": "Glade-tool__glade-mcp.jpg"
  },
+ "Guilherme-M-Mateus/keyframe-coach": {
+  "repo": "Guilherme-M-Mateus/keyframe-coach",
+  "url": "https://raw.githubusercontent.com/Guilherme-M-Mateus/keyframe-coach/HEAD/assets/compare-test1.gif",
+  "alt": "Human reference vs Claude without the skill vs Claude with Keyframe Coach",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 1917097,
+  "file": "Guilherme-M-Mateus__keyframe-coach.gif",
+  "still": "Guilherme-M-Mateus__keyframe-coach.jpg"
+ },
+ "HaD0Yun/Doyunha-Gopeak": {
+  "repo": "HaD0Yun/Doyunha-Gopeak",
+  "url": "https://raw.githubusercontent.com/HaD0Yun/Doyunha-Gopeak/HEAD/assets/gopeak-hero-v2.png",
+  "alt": "GoPeak Hero",
+  "score": -2.95,
+  "type": "image/png",
+  "bytes": 1839960,
+  "file": "HaD0Yun__Doyunha-Gopeak.jpg",
+  "still": "HaD0Yun__Doyunha-Gopeak.jpg"
+ },
  "Haoming9527/realistic": {
   "repo": "Haoming9527/realistic",
   "url": "https://raw.githubusercontent.com/Haoming9527/realistic/HEAD/web/media/without.png",
@@ -229,6 +279,26 @@
   "file": "IvanMurzak__Unity-AI-ParticleSystem.gif",
   "still": "IvanMurzak__Unity-AI-ParticleSystem.jpg"
  },
+ "IvanMurzak/Unity-AI-ProBuilder": {
+  "repo": "IvanMurzak/Unity-AI-ProBuilder",
+  "url": "https://raw.githubusercontent.com/IvanMurzak/Unity-AI-ProBuilder/main/docs/promo/promo-probuilder.gif",
+  "alt": "ProBuilder",
+  "score": 2.6,
+  "type": "image/gif",
+  "bytes": 7925986,
+  "file": "IvanMurzak__Unity-AI-ProBuilder.gif",
+  "still": "IvanMurzak__Unity-AI-ProBuilder.jpg"
+ },
+ "IvanMurzak/Unity-MCP": {
+  "repo": "IvanMurzak/Unity-MCP",
+  "url": "https://raw.githubusercontent.com/IvanMurzak/Unity-MCP/main/docs/img/ai-connector-window.gif",
+  "alt": "Unity_AI",
+  "score": 1.45,
+  "type": "image/gif",
+  "bytes": 583301,
+  "file": "IvanMurzak__Unity-MCP.gif",
+  "still": "IvanMurzak__Unity-MCP.jpg"
+ },
  "JasmyLab-JANCTION/janction-render": {
   "repo": "JasmyLab-JANCTION/janction-render",
   "url": "https://raw.githubusercontent.com/JasmyLab-JANCTION/janction-render/main/examples/one-command/turntable.gif",
@@ -248,6 +318,16 @@
   "bytes": 70228,
   "file": "LiShengYang-yiyi__YIUI-UnityMCP.jpg",
   "still": "LiShengYang-yiyi__YIUI-UnityMCP.jpg"
+ },
+ "Moh4696/inkworks-skill": {
+  "repo": "Moh4696/inkworks-skill",
+  "url": "https://raw.githubusercontent.com/Moh4696/inkworks-skill/HEAD/examples/engine-walkthrough.webp",
+  "alt": "A cursor steps an inline-4 engine through its strokes on a white drafting sheet,",
+  "score": -0.15,
+  "type": "image/webp",
+  "bytes": 2266740,
+  "file": "Moh4696__inkworks-skill.jpg",
+  "still": "Moh4696__inkworks-skill.jpg"
  },
  "Moh4696/open-3d-skills": {
   "repo": "Moh4696/open-3d-skills",
@@ -389,6 +469,16 @@
   "file": "Students-of-Local__smoothstone.jpg",
   "still": "Students-of-Local__smoothstone.jpg"
  },
+ "TheArcForge/UniClaude": {
+  "repo": "TheArcForge/UniClaude",
+  "url": "https://raw.githubusercontent.com/TheArcForge/UniClaude/HEAD/Documentation/UniClaudeGIF.gif",
+  "alt": "UniClaude",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 649440,
+  "file": "TheArcForge__UniClaude.gif",
+  "still": "TheArcForge__UniClaude.jpg"
+ },
  "TheMarco/godot-game-skills": {
   "repo": "TheMarco/godot-game-skills",
   "url": "https://i.ytimg.com/vi/plEL_W2lK_w/maxresdefault.jpg",
@@ -468,6 +558,16 @@
   "bytes": 420273,
   "file": "arjun988__blender-skills.jpg",
   "still": "arjun988__blender-skills.jpg"
+ },
+ "bangtutorial/bang-animation-roblox": {
+  "repo": "bangtutorial/bang-animation-roblox",
+  "url": "https://raw.githubusercontent.com/bangtutorial/bang-animation-roblox/HEAD/docs/player.jpg",
+  "alt": "The HTML preview player with chapters",
+  "score": 1.45,
+  "type": "image/jpeg",
+  "bytes": 140259,
+  "file": "bangtutorial__bang-animation-roblox.jpg",
+  "still": "bangtutorial__bang-animation-roblox.jpg"
  },
  "codepawl/creator-generalist": {
   "repo": "codepawl/creator-generalist",
@@ -779,6 +879,16 @@
   "file": "kajisho5__blender-skill.jpg",
   "still": "kajisho5__blender-skill.jpg"
  },
+ "kanaworksai-hue/effekseer-vfx-skill": {
+  "repo": "kanaworksai-hue/effekseer-vfx-skill",
+  "url": "https://raw.githubusercontent.com/kanaworksai-hue/effekseer-vfx-skill/HEAD/docs/brand/kanaworks-mark.png",
+  "alt": "",
+  "score": -0.35,
+  "type": "image/png",
+  "bytes": 82651,
+  "file": "kanaworksai-hue__effekseer-vfx-skill.jpg",
+  "still": "kanaworksai-hue__effekseer-vfx-skill.jpg"
+ },
  "leandrodaf/3d-new-era-ai": {
   "repo": "leandrodaf/3d-new-era-ai",
   "url": "https://raw.githubusercontent.com/leandrodaf/3d-new-era-ai/HEAD/docs/images/showcase/13-rendered-plan.jpg",
@@ -789,6 +899,16 @@
   "file": "leandrodaf__3d-new-era-ai.jpg",
   "still": "leandrodaf__3d-new-era-ai.jpg"
  },
+ "lhlGitHub/threejs-architecture-effects": {
+  "repo": "lhlGitHub/threejs-architecture-effects",
+  "url": "https://raw.githubusercontent.com/lhlGitHub/threejs-architecture-effects/HEAD/assets/preview.gif",
+  "alt": "Brick-by-brick construction of a Chinese clock tower",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 1976495,
+  "file": "lhlGitHub__threejs-architecture-effects.gif",
+  "still": "lhlGitHub__threejs-architecture-effects.jpg"
+ },
  "lighfu/unity-agent": {
   "repo": "lighfu/unity-agent",
   "url": "https://raw.githubusercontent.com/lighfu/unity-agent/HEAD/docs/assets/unityagent-light.png",
@@ -798,6 +918,16 @@
   "bytes": 83921,
   "file": "lighfu__unity-agent.jpg",
   "still": "lighfu__unity-agent.jpg"
+ },
+ "liyingsong99/AIBridge": {
+  "repo": "liyingsong99/AIBridge",
+  "url": "https://raw.githubusercontent.com/liyingsong99/AIBridge/HEAD/Images/aibridge-banner.png",
+  "alt": "AIBridge banner",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 1012817,
+  "file": "liyingsong99__AIBridge.jpg",
+  "still": "liyingsong99__AIBridge.jpg"
  },
  "lurkar/just-add-z": {
   "repo": "lurkar/just-add-z",
@@ -859,15 +989,15 @@
   "file": "mromidev__claude-blender-skills.jpg",
   "still": "mromidev__claude-blender-skills.jpg"
  },
- "nirholas/three.ws": {
-  "repo": "nirholas/three.ws",
-  "url": "https://raw.githubusercontent.com/nirholas/three.ws/HEAD/public/screenshots/landing.png",
-  "alt": "Landing",
-  "score": -0.45,
-  "type": "image/png",
-  "bytes": 220326,
-  "file": "nirholas__three.ws.jpg",
-  "still": "nirholas__three.ws.jpg"
+ "pascalorg/editor": {
+  "repo": "pascalorg/editor",
+  "url": "https://raw.githubusercontent.com/pascalorg/editor/HEAD/docs/media/next-demo/cutview.gif",
+  "alt": "A section cut reveals the roof framing and interior",
+  "score": 2.65,
+  "type": "image/gif",
+  "bytes": 766573,
+  "file": "pascalorg__editor.gif",
+  "still": "pascalorg__editor.jpg"
  },
  "quazaai/UnityMCPIntegration": {
   "repo": "quazaai/UnityMCPIntegration",
@@ -969,6 +1099,16 @@
   "file": "tomyud1__godot-mcp.jpg",
   "still": "tomyud1__godot-mcp.jpg"
  },
+ "tsogjavklann/awwwards-3d": {
+  "repo": "tsogjavklann/awwwards-3d",
+  "url": "https://raw.githubusercontent.com/tsogjavklann/awwwards-3d/HEAD/docs/screenshots/minimal-hero.png",
+  "alt": "minimal.html",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 1467611,
+  "file": "tsogjavklann__awwwards-3d.jpg",
+  "still": "tsogjavklann__awwwards-3d.jpg"
+ },
  "tugcantopaloglu/godot-mcp": {
   "repo": "tugcantopaloglu/godot-mcp",
   "url": "https://github.com/user-attachments/assets/ed7ac605-8fb5-4a5f-adf8-4b6912cbc18c",
@@ -988,6 +1128,16 @@
   "bytes": 5591687,
   "file": "undeadpickle__image-to-3d-rebuild.gif",
   "still": "undeadpickle__image-to-3d-rebuild.jpg"
+ },
+ "viettranx/3dviz-pro-max": {
+  "repo": "viettranx/3dviz-pro-max",
+  "url": "https://raw.githubusercontent.com/viettranx/3dviz-pro-max/HEAD/docs/demos/harness-village.gif",
+  "alt": "Harness Village: a fantasy village with camera navigation and animated creatures",
+  "score": 2.7,
+  "type": "image/gif",
+  "bytes": 7007075,
+  "file": "viettranx__3dviz-pro-max.gif",
+  "still": "viettranx__3dviz-pro-max.jpg"
  },
  "vinhhien112/img2obj": {
   "repo": "vinhhien112/img2obj",
@@ -1028,6 +1178,16 @@
   "bytes": 1166222,
   "file": "wzyn20051216__solidworks-automation-skill.gif",
   "still": "wzyn20051216__solidworks-automation-skill.jpg"
+ },
+ "yoruuuchan/create-blender-story-video": {
+  "repo": "yoruuuchan/create-blender-story-video",
+  "url": "https://raw.githubusercontent.com/yoruuuchan/create-blender-story-video/HEAD/docs/media/poolcore.gif",
+  "alt": "Poolcore：空无一人的泳池，4 秒 1080p 真实渲染",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 6961766,
+  "file": "yoruuuchan__create-blender-story-video.gif",
+  "still": "yoruuuchan__create-blender-story-video.jpg"
  },
  "zhicwan/manifold3d-mcp": {
   "repo": "zhicwan/manifold3d-mcp",
