@@ -319,6 +319,16 @@
   "file": "LiShengYang-yiyi__YIUI-UnityMCP.jpg",
   "still": "LiShengYang-yiyi__YIUI-UnityMCP.jpg"
  },
+ "MarcelinoBudiman/make-disney-animation": {
+  "repo": "MarcelinoBudiman/make-disney-animation",
+  "url": "https://raw.githubusercontent.com/MarcelinoBudiman/make-disney-animation/HEAD/assets/before-after.gif",
+  "alt": "Before and After: Default AI vs make-disney-animation",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 7685048,
+  "file": "MarcelinoBudiman__make-disney-animation.gif",
+  "still": "MarcelinoBudiman__make-disney-animation.jpg"
+ },
  "Moh4696/inkworks-skill": {
   "repo": "Moh4696/inkworks-skill",
   "url": "https://raw.githubusercontent.com/Moh4696/inkworks-skill/HEAD/examples/engine-walkthrough.webp",
