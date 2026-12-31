@@ -509,6 +509,16 @@
   "file": "TiElixir__blender-anything.jpg",
   "still": "TiElixir__blender-anything.jpg"
  },
+ "Zoro1202/Prop-Maker": {
+  "repo": "Zoro1202/Prop-Maker",
+  "url": "https://raw.githubusercontent.com/Zoro1202/Prop-Maker/HEAD/docs/demo.gif",
+  "alt": "20-second demo of the boxer engine, cable reel and cart, from studio renders to ",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 9027145,
+  "file": "Zoro1202__Prop-Maker.gif",
+  "still": "Zoro1202__Prop-Maker.jpg"
+ },
  "achimala/dream-loop": {
   "repo": "achimala/dream-loop",
   "url": "https://raw.githubusercontent.com/achimala/dream-loop/HEAD/assets/vesper-preview.gif",
@@ -748,6 +758,56 @@
   "bytes": 4039264,
   "file": "fournarin__claymation.jpg",
   "still": "fournarin__claymation.jpg"
+ },
+ "gokayfem/conceptual-smooth-rigging": {
+  "repo": "gokayfem/conceptual-smooth-rigging",
+  "url": "https://raw.githubusercontent.com/gokayfem/conceptual-smooth-rigging/HEAD/gallery/vault.webp",
+  "alt": "Orc vault",
+  "score": -0.05,
+  "type": "image/webp",
+  "bytes": 253478,
+  "file": "gokayfem__conceptual-smooth-rigging.jpg",
+  "still": "gokayfem__conceptual-smooth-rigging.jpg"
+ },
+ "gokayfem/gaussian-splat-to-blender-nodes": {
+  "repo": "gokayfem/gaussian-splat-to-blender-nodes",
+  "url": "https://raw.githubusercontent.com/gokayfem/gaussian-splat-to-blender-nodes/HEAD/gallery/world-to-world-mapping.jpg",
+  "alt": "World to World Mapping release: grey and textured Blender scene comparison",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 186802,
+  "file": "gokayfem__gaussian-splat-to-blender-nodes.jpg",
+  "still": "gokayfem__gaussian-splat-to-blender-nodes.jpg"
+ },
+ "gokayfem/image-to-sculpt": {
+  "repo": "gokayfem/image-to-sculpt",
+  "url": "https://raw.githubusercontent.com/gokayfem/image-to-sculpt/HEAD/gallery/inputs.jpg",
+  "alt": "Three inputs: an AI character render, a photo of a glazed ceramic figurine, a br",
+  "score": -2.5,
+  "type": "image/jpeg",
+  "bytes": 95587,
+  "file": "gokayfem__image-to-sculpt.jpg",
+  "still": "gokayfem__image-to-sculpt.jpg"
+ },
+ "gokayfem/video-to-blender": {
+  "repo": "gokayfem/video-to-blender",
+  "url": "https://raw.githubusercontent.com/gokayfem/video-to-blender/HEAD/gallery/storybook/render.jpg",
+  "alt": "Storybook Street: a frame rendered from the node graphs",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 211595,
+  "file": "gokayfem__video-to-blender.jpg",
+  "still": "gokayfem__video-to-blender.jpg"
+ },
+ "gokayfem/video-to-physics": {
+  "repo": "gokayfem/video-to-physics",
+  "url": "https://raw.githubusercontent.com/gokayfem/video-to-physics/HEAD/gallery/thumb_brass-pendulum.jpg",
+  "alt": "",
+  "score": 1.9,
+  "type": "image/jpeg",
+  "bytes": 25171,
+  "file": "gokayfem__video-to-physics.jpg",
+  "still": "gokayfem__video-to-physics.jpg"
  },
  "hi-godot/godot-ai": {
   "repo": "hi-godot/godot-ai",
