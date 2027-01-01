@@ -349,6 +349,16 @@
   "file": "Moh4696__open-3d-skills.jpg",
   "still": "Moh4696__open-3d-skills.jpg"
  },
+ "Motionsites-AI/3d-website-builder": {
+  "repo": "Motionsites-AI/3d-website-builder",
+  "url": "https://raw.githubusercontent.com/Motionsites-AI/3d-website-builder/HEAD/docs/big-wave-rider.webp",
+  "alt": "Big Wave Rider: a jet ski rider in front of a giant turquoise wave",
+  "score": 0.0,
+  "type": "image/webp",
+  "bytes": 1708202,
+  "file": "Motionsites-AI__3d-website-builder.jpg",
+  "still": "Motionsites-AI__3d-website-builder.jpg"
+ },
  "Nyxera0x/cutaway": {
   "repo": "Nyxera0x/cutaway",
   "url": "https://raw.githubusercontent.com/Nyxera0x/cutaway/HEAD/docs/tarantula.gif",
@@ -588,6 +598,16 @@
   "bytes": 140259,
   "file": "bangtutorial__bang-animation-roblox.jpg",
   "still": "bangtutorial__bang-animation-roblox.jpg"
+ },
+ "cbevss/claude-photorealistic-materials": {
+  "repo": "cbevss/claude-photorealistic-materials",
+  "url": "https://raw.githubusercontent.com/cbevss/claude-photorealistic-materials/HEAD/assets/previews/blender-three.jpg",
+  "alt": "Left, a Cycles render of a blue anodised handheld recorder with a lit screen, fr",
+  "score": 1.65,
+  "type": "image/jpeg",
+  "bytes": 30928,
+  "file": "cbevss__claude-photorealistic-materials.jpg",
+  "still": "cbevss__claude-photorealistic-materials.jpg"
  },
  "codepawl/creator-generalist": {
   "repo": "codepawl/creator-generalist",
@@ -1048,6 +1068,16 @@
   "bytes": 62564,
   "file": "mintdotgg__mint-threejs-skills.jpg",
   "still": "mintdotgg__mint-threejs-skills.jpg"
+ },
+ "mizunoreisuke/film-realism-workflow": {
+  "repo": "mizunoreisuke/film-realism-workflow",
+  "url": "https://raw.githubusercontent.com/mizunoreisuke/film-realism-workflow/HEAD/showcase/studio.jpg",
+  "alt": "控制台真实运行截图",
+  "score": -0.05,
+  "type": "image/jpeg",
+  "bytes": 123467,
+  "file": "mizunoreisuke__film-realism-workflow.jpg",
+  "still": "mizunoreisuke__film-realism-workflow.jpg"
  },
  "mromidev/claude-blender-skills": {
   "repo": "mromidev/claude-blender-skills",
