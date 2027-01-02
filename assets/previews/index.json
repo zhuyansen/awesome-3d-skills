@@ -59,6 +59,16 @@
   "file": "CesiumGS__cesiumjs-ai-starter-app.gif",
   "still": "CesiumGS__cesiumjs-ai-starter-app.jpg"
  },
+ "ChangmenC/dango-engine": {
+  "repo": "ChangmenC/dango-engine",
+  "url": "https://raw.githubusercontent.com/ChangmenC/dango-engine/HEAD/docs/media/tune.webp",
+  "alt": "F2 调整效果演示",
+  "score": 1.6,
+  "type": "image/webp",
+  "bytes": 2001516,
+  "file": "ChangmenC__dango-engine.jpg",
+  "still": "ChangmenC__dango-engine.jpg"
+ },
  "CharlieDreemur/Anyone3D": {
   "repo": "CharlieDreemur/Anyone3D",
   "url": "https://raw.githubusercontent.com/CharlieDreemur/Anyone3D/HEAD/media/sam-v2-views.png",
@@ -619,16 +629,6 @@
   "file": "codepawl__creator-generalist.gif",
   "still": "codepawl__creator-generalist.jpg"
  },
- "codepawl/crucible": {
-  "repo": "codepawl/crucible",
-  "url": "https://crucible.codepawl.com/previews/hero-classroom.webp",
-  "alt": "A sunlit classroom with wooden desks and chairs, a chalkboard and tall windows w",
-  "score": -2.5,
-  "type": "image/webp",
-  "bytes": 161466,
-  "file": "codepawl__crucible.jpg",
-  "still": "codepawl__crucible.jpg"
- },
  "codepawl/viz3d": {
   "repo": "codepawl/viz3d",
   "url": "https://raw.githubusercontent.com/codepawl/viz3d/HEAD/docs/images/self-review.jpg",
@@ -1059,6 +1059,16 @@
   "file": "michaelheina__threejs-cinematic-skill-for-agents.jpg",
   "still": "michaelheina__threejs-cinematic-skill-for-agents.jpg"
  },
+ "mimmo-the-root/UEFN-dream-bot-team": {
+  "repo": "mimmo-the-root/UEFN-dream-bot-team",
+  "url": "https://raw.githubusercontent.com/mimmo-the-root/UEFN-dream-bot-team/HEAD/docs/images/agent-console.png",
+  "alt": "Agent Console",
+  "score": -0.9,
+  "type": "image/png",
+  "bytes": 829939,
+  "file": "mimmo-the-root__UEFN-dream-bot-team.jpg",
+  "still": "mimmo-the-root__UEFN-dream-bot-team.jpg"
+ },
  "mintdotgg/mint-threejs-skills": {
   "repo": "mintdotgg/mint-threejs-skills",
   "url": "https://play.mint.gg/experience-assets/vanguard-protocol/social-card.webp",
@@ -1089,6 +1099,16 @@
   "file": "mromidev__claude-blender-skills.jpg",
   "still": "mromidev__claude-blender-skills.jpg"
  },
+ "og-response/motion-designer": {
+  "repo": "og-response/motion-designer",
+  "url": "https://raw.githubusercontent.com/og-response/motion-designer/HEAD/examples/behind-you/poster.jpg",
+  "alt": "Behind You: a car, a desert after sunset, and what stands up out of the sand",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 221144,
+  "file": "og-response__motion-designer.jpg",
+  "still": "og-response__motion-designer.jpg"
+ },
  "pascalorg/editor": {
   "repo": "pascalorg/editor",
   "url": "https://raw.githubusercontent.com/pascalorg/editor/HEAD/docs/media/next-demo/cutview.gif",
@@ -1098,6 +1118,16 @@
   "bytes": 766573,
   "file": "pascalorg__editor.gif",
   "still": "pascalorg__editor.jpg"
+ },
+ "proyecto26/procedural-island-skills": {
+  "repo": "proyecto26/procedural-island-skills",
+  "url": "https://raw.githubusercontent.com/proyecto26/procedural-island-skills/HEAD/docs/village.jpg",
+  "alt": "Village by the sea",
+  "score": -0.05,
+  "type": "image/jpeg",
+  "bytes": 508779,
+  "file": "proyecto26__procedural-island-skills.jpg",
+  "still": "proyecto26__procedural-island-skills.jpg"
  },
  "quazaai/UnityMCPIntegration": {
   "repo": "quazaai/UnityMCPIntegration",
@@ -1268,6 +1298,16 @@
   "bytes": 378473,
   "file": "wolffe__three.js-skills.jpg",
   "still": "wolffe__three.js-skills.jpg"
+ },
+ "wzsgdb-gth/NX-Agent-Kit": {
+  "repo": "wzsgdb-gth/NX-Agent-Kit",
+  "url": "https://raw.githubusercontent.com/wzsgdb-gth/NX-Agent-Kit/HEAD/docs/showcase/nx-drawing-to-prt.gif",
+  "alt": "AI 操作 UG 建模演示。根据尺寸拉伸、打孔、重开核对偏孔并另建修正件",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 589536,
+  "file": "wzsgdb-gth__NX-Agent-Kit.gif",
+  "still": "wzsgdb-gth__NX-Agent-Kit.jpg"
  },
  "wzyn20051216/solidworks-automation-skill": {
   "repo": "wzyn20051216/solidworks-automation-skill",
